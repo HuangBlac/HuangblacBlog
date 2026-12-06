@@ -20,8 +20,6 @@
 .resume-header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
   min-height: 4.6rem;
   border-bottom: 1px solid var(--resume-rule);
 }
@@ -171,12 +169,25 @@
 
 .resume-footer {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: 0.5rem;
   padding-block: 1rem 1.25rem;
   border-top: 1px solid var(--resume-rule);
   color: var(--resume-muted);
   font-size: 0.82rem;
+}
+
+.resume-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.35rem 0.9rem;
+  margin-inline-start: auto;
+}
+
+.resume-footer-links a {
+  padding-block: 0.25rem;
 }
 
 @media (max-width: 760px) {

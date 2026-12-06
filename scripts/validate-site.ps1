@@ -56,9 +56,10 @@ if ($unexpectedFiles) {
   throw "Build output contains source-only files: $($unexpectedFiles.FullName -join ', ')"
 }
 
-$privateName = [string]([char]0x9EC4) + [char]0x5357 + [char]0x6A35
+$resumePath = Join-Path $resolvedSiteRoot "index.html"
+$resumeName = [string]([char]0x9EC4) + [char]0x5357 + [char]0x6A35
+$resumeEnglishName = "Huang Nanqiao"
 $forbiddenText = @(
-  $privateName,
   "C:\Users\",
   "AppData",
   "ZHIHU_ACCESS_SECRET",
@@ -75,6 +76,12 @@ $textFiles = Get-ChildItem -LiteralPath $resolvedSiteRoot -Recurse -File | Where
 
 foreach ($file in $textFiles) {
   $content = [System.IO.File]::ReadAllText($file.FullName, [System.Text.Encoding]::UTF8)
+  if ($file.FullName -ne $resumePath -and (
+    $content.Contains($resumeName) -or
+    $content.IndexOf($resumeEnglishName, [System.StringComparison]::OrdinalIgnoreCase) -ge 0
+  )) {
+    throw "The resume name may only appear in the root index.html. Found in '$($file.FullName)'."
+  }
   foreach ($needle in $forbiddenText) {
     if ($content.Contains($needle)) {
       throw "Forbidden private text '$needle' found in '$($file.Name)'."

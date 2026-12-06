@@ -7,7 +7,7 @@
 - 技术形态：原生 HTML、CSS、JavaScript，保留 `file://` 直接打开能力
 - 发布方式：推送 `main` 后由 GitHub Actions 构建并部署到 GitHub Pages
 
-首页展示公开个人简历。「更多」直接打开小黑的晓店，内有工作、习作、公共写作、游戏项目和分阶段创作目录。
+首页展示署本名的公开简历，页脚链接通往小黑的晓店。公共写作、日常宣传与相关对外分享默认使用内容站或具体文章的链接，署名黄晓黑。
 绝对没有什么彩蛋，不要瞎琢磨。
 
 ## 本地预览
@@ -67,7 +67,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\verify-site.ps1
 - 每篇文章都生成 `/article/<slug>/` 静态页面，并包含分享、canonical 与 Article JSON-LD 元数据；
 - `sitemap.xml` 覆盖首页、小店、活动页和全部正式文章 URL，公开目录不暴露 Markdown 源文件路径；
 - `dist/` 只包含发布所需文件；
-- 发布产物不含本名、本地路径、凭据、聊天导出信息或失效站内链接。
+- 本名只出现在简历首页。发布产物不含本地路径、凭据、聊天导出信息或失效站内链接。
 
 需要在与 GitHub 接近的固定 Linux 环境中复核时运行：
 
