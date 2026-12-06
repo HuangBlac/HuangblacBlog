@@ -115,6 +115,10 @@
   line-height: 1.45;
 }
 
+.resume-education p + h3 {
+  margin-top: 1rem;
+}
+
 .resume-section h3 a {
   text-decoration: none;
 }
