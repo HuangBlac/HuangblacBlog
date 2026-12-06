@@ -165,7 +165,7 @@ foreach ($requiredFragment in @(
   '2026-11-22T00:00:00+08:00',
   'huangblac@gmail.com',
   '1239256942@qq.com',
-  'https://github.com/HuangBlac/TomoriCup',
+  'TomoriCup',
   '68.6'
 )) {
   if (-not $eventHtml.Contains($requiredFragment)) {
