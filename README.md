@@ -7,7 +7,7 @@
 - 技术形态：原生 HTML、CSS、JavaScript，保留 `file://` 直接打开能力
 - 发布方式：推送 `main` 后由 GitHub Actions 构建并部署到 GitHub Pages
 
-首页展示代表工作、进行中的习作、公共写作、游戏项目和分阶段创作目录。
+首页展示公开个人简历。「更多」菜单通往小黑的晓店，内有工作、习作、公共写作、游戏项目和分阶段创作目录。
 绝对没有什么彩蛋，不要瞎琢磨。
 
 ## 本地预览
@@ -20,7 +20,7 @@ python -m http.server 4173 --bind 127.0.0.1
 
 ## 高松灯杯征集通告维护
 
-`gaosongdeng-cup.html` 是高松灯杯的独立正式征集通告，首页简介下方提供入口；专用样式在 `gaosongdeng-cup.css`。规则直接写在静态 HTML 中，支持 `file://` 阅读，不进入文章目录。便于复制传播的宣传文字稿暂存于被 Git 忽略的 `work/高松灯杯-站点实施/promotion/gaosongdeng-cup.md`；通告是唯一规则来源；宣传稿是否已转发须单独核验。
+`gaosongdeng-cup.html` 是高松灯杯的独立正式征集通告，「更多」菜单提供入口；专用样式在 `gaosongdeng-cup.css`。规则直接写在静态 HTML 中，支持 `file://` 阅读，不进入文章目录。便于复制传播的宣传文字稿暂存于被 Git 忽略的 `work/高松灯杯-站点实施/promotion/gaosongdeng-cup.md`；通告是唯一规则来源；宣传稿是否已转发须单独核验。
 
 线上通告于 2026 年 9 月 24 日 17:25:40（北京时间）首次成功公开并开始接稿，页面已标注该时刻；后续部署不改变开放时刻。通告可访问不代表两邮箱收件、回执和真实投稿已完成核验。若评分无法按原定时间完成，须在 11 月 22 日公开进度和新时间。
 
@@ -44,7 +44,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\sync-article-data.ps1
 
 新增文章时，只需增加 Markdown 正文、在统一目录中登记元数据，再运行同步和统一验证脚本。构建输出中的文章总数与各阶段数量会随目录自动变化。
 
-工作、习作和游戏项目卡片仍直接维护在 `index.html`。右侧“当前关注”的公开默认值和首页精选更新时间维护在 `site-data.js`；浏览器里的本地编辑只影响当前设备。
+工作、习作和游戏项目卡片维护在 `explore.html`。小店侧栏「当前关注」的公开默认值和精选更新时间维护在 `site-data.js`；浏览器里的本地编辑只影响当前设备。
 
 同步脚本负责重写文章浏览器数据，Docker 验证只检查它们是否已同步，不会自动修复。因此文章维护顺序固定为：修改目录或正文 → 运行 `sync-article-data.ps1` → 运行 `verify-site.ps1` 或 `verify-site-in-docker.ps1` → 提交。
 
@@ -65,7 +65,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\verify-site.ps1
 - 每份公开 Markdown 都已登记，两个生成文件与目录同步；
 - JavaScript 语法正确；
 - 每篇文章都生成 `/article/<slug>/` 静态页面，并包含分享、canonical 与 Article JSON-LD 元数据；
-- `sitemap.xml` 覆盖首页、活动页和全部正式文章 URL，公开目录不暴露 Markdown 源文件路径；
+- `sitemap.xml` 覆盖首页、小店、活动页和全部正式文章 URL，公开目录不暴露 Markdown 源文件路径；
 - `dist/` 只包含发布所需文件；
 - 发布产物不含本名、本地路径、凭据、聊天导出信息或失效站内链接。
 
@@ -89,8 +89,9 @@ Docker 脚本使用 `Dockerfile.ci` 中固定摘要的 PowerShell 7.4 基础镜�
 
 ## 主要文件
 
-- `index.html`、`styles.css`、`script.js`：首页结构、视觉和交互。
-- `site-data.js`：公开的“当前关注”默认值与首页精选更新时间。
+- `index.html`、`resume.css`：公开简历。
+- `explore.html`、`script.js`、`site-data.js`：小店与内容目录、当前关注和精选更新时间。
+- `styles.css`、`navigation.js`：共用样式、导航和旧首页栏目链接的跳转。
 - `article.html`、`article.css`、`article.js`：统一文章阅读模板和 `file://` 兼容入口；构建时生成正式静态文章 URL。
 - `content/article-catalog.json`：文章元数据唯一来源。
 - `content/`：公共写作与创作 Markdown 正文。

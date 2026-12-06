@@ -18,6 +18,9 @@ if (-not (Test-Path -LiteralPath $resolvedSiteRoot -PathType Container)) {
 
 $requiredFiles = @(
   "index.html",
+  "explore.html",
+  "resume.css",
+  "navigation.js",
   "404.html",
   "robots.txt",
   "sitemap.xml",
@@ -184,9 +187,18 @@ foreach ($obsoletePattern in @(
     throw "Static event page contains obsolete copy matching: $obsoletePattern"
   }
 }
-$homeHtml = [System.IO.File]::ReadAllText((Join-Path $resolvedSiteRoot "index.html"), [System.Text.Encoding]::UTF8)
-if (-not $homeHtml.Contains('href="gaosongdeng-cup.html"') -or -not [regex]::IsMatch($homeHtml, '\u9605\u8bfb\u6b63\u5f0f\u5f81\u96c6\u901a\u544a')) {
-  throw "Homepage does not link to the formal event notice."
+$archiveUrl = "https://huangblac.com/explore.html"
+if (-not $sitemap.Contains("<loc>$archiveUrl</loc>")) {
+  throw "Sitemap is missing archive URL '$archiveUrl'."
+}
+$archiveHtml = [System.IO.File]::ReadAllText((Join-Path $resolvedSiteRoot "explore.html"), [System.Text.Encoding]::UTF8)
+if (-not $archiveHtml.Contains('href="gaosongdeng-cup.html"')) {
+  throw "The content archive does not link to the formal event notice."
+}
+foreach ($sectionId in @("featured", "work", "practice", "buzz", "creative", "about")) {
+  if (-not $archiveHtml.Contains("id=`"$sectionId`"")) {
+    throw "Content archive is missing section '$sectionId'."
+  }
 }
 foreach ($article in $catalog.articles) {
   $expectedUrl = "https://huangblac.com/article/$($article.slug)/"

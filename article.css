@@ -2,11 +2,6 @@
   position: static;
 }
 
-.article-nav a[aria-current="page"] {
-  color: var(--acid);
-  background: #171b20;
-}
-
 .reader-grid {
   display: grid;
   grid-template-columns: minmax(0, 2.25fr) minmax(260px, 0.75fr);

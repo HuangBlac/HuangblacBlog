@@ -25,6 +25,7 @@ if (
 & (Join-Path $PSScriptRoot "check-article-sync.ps1")
 
 $javascriptFiles = @(
+  "navigation.js",
   "script.js",
   "site-data.js",
   "article.js",
@@ -48,9 +49,12 @@ New-Item -ItemType Directory -Path $resolvedOutput | Out-Null
 
 $publicFiles = @(
   "index.html",
+  "explore.html",
+  "resume.css",
   "404.html",
   "robots.txt",
   "styles.css",
+  "navigation.js",
   "script.js",
   "site-data.js",
   "article.html",
@@ -95,6 +99,7 @@ $articleTemplate = [System.IO.File]::ReadAllText((Join-Path $projectRoot "articl
 $catalog = (Get-Content -Raw -Encoding UTF8 (Join-Path $projectRoot "content/article-catalog.json")) | ConvertFrom-Json
 $sitemapUrls = New-Object System.Collections.Generic.List[string]
 $sitemapUrls.Add("$siteUrl/")
+$sitemapUrls.Add("$siteUrl/explore.html")
 $sitemapUrls.Add("$siteUrl/gaosongdeng-cup.html")
 
 foreach ($article in $catalog.articles) {
@@ -128,6 +133,7 @@ foreach ($article in $catalog.articles) {
   $html = Set-HeadValue $html '<script type="application/ld\+json" data-article-schema>.*?</script>' "<script type=`"application/ld+json`" data-article-schema>$schemaJson</script>"
   $html = $html.Replace('href="assets/', 'href="../../assets/').Replace('href="styles.css"', 'href="../../styles.css"').Replace('href="article.css"', 'href="../../article.css"')
   $html = $html.Replace('href="index.html', 'href="../../index.html').Replace('src="article-', 'src="../../article-').Replace('src="article.js"', 'src="../../article.js"')
+  $html = $html.Replace('href="explore.html', 'href="../../explore.html').Replace('href="gaosongdeng-cup.html"', 'href="../../gaosongdeng-cup.html"').Replace('src="navigation.js"', 'src="../../navigation.js"')
 
   $articleOutput = Join-Path $resolvedOutput "article/$($article.slug)/index.html"
   New-Item -ItemType Directory -Force -Path (Split-Path -Parent $articleOutput) | Out-Null

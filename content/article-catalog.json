@@ -2,13 +2,13 @@
   "sections": {
     "buzz": {
       "label": "炒作栏目",
-      "anchor": "index.html#buzz",
+      "anchor": "explore.html#buzz",
       "context": "站内原文归档",
       "sourceNote": "以上为本地归档的原稿内容。外部页面可能包含后续编辑、评论和互动信息。"
     },
     "creative": {
       "label": "创作栏目",
-      "anchor": "index.html#creative",
+      "anchor": "explore.html#creative",
       "context": "创作原稿归档"
     }
   },

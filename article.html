@@ -31,7 +31,7 @@
   <div class="site-frame" id="top">
     <header class="site-header article-site-header">
       <div class="masthead">
-        <a class="brand" href="index.html" aria-label="返回小黑的晓店首页">
+        <a class="brand" href="explore.html" aria-label="返回小黑的晓店">
           <span class="brand-mark" aria-hidden="true">晓</span>
           <span>
             <strong>小黑的晓店</strong>
@@ -39,23 +39,27 @@
           </span>
         </a>
         <p class="masthead-note" data-article-context>站内原文归档</p>
-        <div class="masthead-links">
-          <a href="index.html#buzz" data-article-back>返回炒作栏目 ←</a>
-        </div>
+        <nav class="site-navigation" aria-label="主导航">
+          <a href="index.html">简历</a>
+          <details class="site-menu">
+            <summary>更多</summary>
+            <ul>
+              <li><a href="explore.html">小黑的晓店</a></li>
+              <li><a href="explore.html#work">工作</a></li>
+              <li><a href="explore.html#practice">习作</a></li>
+              <li><a href="explore.html#buzz" data-section-nav="buzz">炒作</a></li>
+              <li><a href="explore.html#creative" data-section-nav="creative">创作与游戏</a></li>
+              <li><a href="explore.html#about">关于店主</a></li>
+              <li><a href="gaosongdeng-cup.html">高松灯杯</a></li>
+            </ul>
+          </details>
+        </nav>
       </div>
-
-      <nav class="section-nav article-nav" aria-label="网站栏目">
-        <a href="index.html#featured"><strong>首页精选</strong><small>Featured</small></a>
-        <a href="index.html#work"><strong>工作</strong><small>Work</small></a>
-        <a href="index.html#practice"><strong>习作</strong><small>Practice</small></a>
-        <a href="index.html#buzz" aria-current="page" data-section-nav="buzz"><strong>炒作</strong><small>Public Notes</small></a>
-        <a href="index.html#about"><strong>关于店主</strong><small>About</small></a>
-      </nav>
     </header>
 
     <div class="reader-grid">
       <main class="article-reader">
-        <a class="article-back" href="index.html#buzz" data-article-back>← 返回炒作栏目</a>
+        <a class="article-back" href="explore.html#buzz" data-article-back>← 返回炒作栏目</a>
 
         <header class="article-header">
           <p class="article-kicker" data-article-kicker>PUBLIC NOTES / 原稿归档</p>
@@ -108,6 +112,7 @@
   </div>
 
   <script src="article-data.js"></script>
+  <script src="navigation.js"></script>
   <script src="article-catalog.js"></script>
   <script src="article.js"></script>
 </body>

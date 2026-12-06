@@ -1,5 +1,3 @@
-const navigationLinks = [...document.querySelectorAll("[data-nav] a[href^='#']")];
-
 const featuredDate = document.querySelector("[data-featured-date]");
 if (featuredDate && /^\d{4}-\d{2}-\d{2}$/.test(window.siteData?.featuredUpdated ?? "")) {
   const [year, month] = window.siteData.featuredUpdated.split("-");
@@ -8,30 +6,14 @@ if (featuredDate && /^\d{4}-\d{2}-\d{2}$/.test(window.siteData?.featuredUpdated 
   featuredDate.setAttribute("aria-label", `更新于 ${year}年${Number(month)}月`);
 }
 
-const observedSections = navigationLinks
-  .map((link) => document.querySelector(link.getAttribute("href")))
-  .filter(Boolean);
+const creativeSection = document.querySelector("#creative");
 
-if ("IntersectionObserver" in window) {
-  const sectionObserver = new IntersectionObserver(
-    (entries) => {
-      const visibleSection = entries
-        .filter((entry) => entry.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-
-      if (!visibleSection) return;
-
-      navigationLinks.forEach((link) => {
-        const isCurrent = link.getAttribute("href") === `#${visibleSection.target.id}`;
-        if (isCurrent) link.setAttribute("aria-current", "true");
-        else link.removeAttribute("aria-current");
-      });
-    },
-    { rootMargin: "-18% 0px -68%", threshold: [0, 0.15, 0.5] },
-  );
-
-  observedSections.forEach((section) => sectionObserver.observe(section));
+function openLinkedCreativeSection() {
+  if (window.location.hash === "#creative") creativeSection.open = true;
 }
+
+openLinkedCreativeSection();
+window.addEventListener("hashchange", openLinkedCreativeSection);
 
 const focusWidget = document.querySelector("[data-focus-widget]");
 
