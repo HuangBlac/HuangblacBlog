@@ -192,8 +192,11 @@ if (-not $sitemap.Contains("<loc>$archiveUrl</loc>")) {
   throw "Sitemap is missing archive URL '$archiveUrl'."
 }
 $archiveHtml = [System.IO.File]::ReadAllText((Join-Path $resolvedSiteRoot "explore.html"), [System.Text.Encoding]::UTF8)
-if (-not $archiveHtml.Contains('href="gaosongdeng-cup.html"')) {
-  throw "The content archive does not link to the formal event notice."
+foreach ($pageName in @("index.html", "explore.html", "article.html")) {
+  $pageHtml = [System.IO.File]::ReadAllText((Join-Path $resolvedSiteRoot $pageName), [System.Text.Encoding]::UTF8)
+  if ([regex]::IsMatch($pageHtml, 'href="[^"]*gaosongdeng-cup\.html[^"]*"')) {
+    throw "Page '$pageName' links to the closed event notice."
+  }
 }
 foreach ($sectionId in @("featured", "work", "practice", "buzz", "creative", "about")) {
   if (-not $archiveHtml.Contains("id=`"$sectionId`"")) {

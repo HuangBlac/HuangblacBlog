@@ -133,7 +133,7 @@ foreach ($article in $catalog.articles) {
   $html = Set-HeadValue $html '<script type="application/ld\+json" data-article-schema>.*?</script>' "<script type=`"application/ld+json`" data-article-schema>$schemaJson</script>"
   $html = $html.Replace('href="assets/', 'href="../../assets/').Replace('href="styles.css"', 'href="../../styles.css"').Replace('href="article.css"', 'href="../../article.css"')
   $html = $html.Replace('href="index.html', 'href="../../index.html').Replace('src="article-', 'src="../../article-').Replace('src="article.js"', 'src="../../article.js"')
-  $html = $html.Replace('href="explore.html', 'href="../../explore.html').Replace('href="gaosongdeng-cup.html"', 'href="../../gaosongdeng-cup.html"').Replace('src="navigation.js"', 'src="../../navigation.js"')
+  $html = $html.Replace('href="explore.html', 'href="../../explore.html').Replace('src="navigation.js"', 'src="../../navigation.js"')
 
   $articleOutput = Join-Path $resolvedOutput "article/$($article.slug)/index.html"
   New-Item -ItemType Directory -Force -Path (Split-Path -Parent $articleOutput) | Out-Null
