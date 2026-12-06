@@ -60,6 +60,17 @@
           </article>
 
           <article class="resume-project">
+            <h3>低精度预训练的 BF16 与 FP8 对照</h3>
+            <p class="resume-meta">训练实验 · 2026</p>
+            <ul>
+              <li>在字符级 GPT 上比较 BF16 与 FP8 训练，分别测量固定步数和达到同一验证损失的耗时。</li>
+              <li>在单张 NVIDIA L4 上固定初始权重、样本顺序和学习率调度，两组各运行 2,000 步。</li>
+              <li>在 24 个线性投影中使用 FP8，保留 FP32 主权重和优化器状态，两组统一用 BF16 计算验证损失。</li>
+              <li>完成 2,000 步并读出验证损失，BF16 与 FP8 分别耗时 <strong>382.25 秒</strong>和 <strong>370.42 秒</strong>。首次达到 1.55 验证损失门槛的耗时分别为 133.38 秒和 143.43 秒。</li>
+            </ul>
+          </article>
+
+          <article class="resume-project">
             <h3><a href="https://github.com/HuangBlac/SLAI">音频大模型的情绪识别评测 <span aria-hidden="true">↗</span></a></h3>
             <p class="resume-meta">小组实训 · 2026</p>
             <ul>
@@ -67,17 +78,6 @@
               <li>负责 GPT-Audio-1.5 的评测，分析模型频繁预测为中性的错例。</li>
               <li>在同一批 120 条 CREMA-D 录音上，对比纯音频和加入声学摘要的输入。</li>
               <li>加入摘要后，预测为中性的条数由 97 降为 76，宏平均 F1 由 0.222 升至 0.268。</li>
-            </ul>
-          </article>
-
-          <article class="resume-project">
-            <h3><a href="https://github.com/HuangBlac/RFM-PDE">偏微分方程的随机特征方法复现 <span aria-hidden="true">↗</span></a></h3>
-            <p class="resume-meta">科研训练 · 2025</p>
-            <ul>
-              <li>研读随机特征方法，以二维 Poisson 方程作为复现算例。</li>
-              <li>调整子域与随机特征参数，记录测试结果。</li>
-              <li>在 100 万个网格点上比较数值解与解析解。</li>
-              <li>公开笔记本中一次运行的最大点态绝对误差约为 5.59 × 10<sup>−11</sup>。</li>
             </ul>
           </article>
         </section>
