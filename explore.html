@@ -37,21 +37,11 @@
           </span>
         </a>
 
-        <p class="masthead-note">数学、AI、公共写作与一点不实用的创作</p>
+        <p class="masthead-note">数学、AI、公共写作与创作</p>
 
         <nav class="site-navigation" aria-label="主导航">
           <a href="index.html">简历</a>
-          <details class="site-menu">
-            <summary>更多</summary>
-            <ul>
-              <li><a href="explore.html" aria-current="page">小黑的晓店</a></li>
-              <li><a href="#work">工作</a></li>
-              <li><a href="#practice">习作</a></li>
-              <li><a href="#buzz">炒作</a></li>
-              <li><a href="#creative">创作与游戏</a></li>
-              <li><a href="#about">关于店主</a></li>
-            </ul>
-          </details>
+          <a href="explore.html" aria-current="page">内容站</a>
         </nav>
       </div>
     </header>
@@ -63,7 +53,7 @@
       </div>
       <div class="welcome-copy">
         <p class="overline">WELCOME / 欢迎光临</p>
-        <p><strong>这里是黄晓黑的个人内容站。</strong>AI与数学交叉学科边缘人物，现为学生，一边做内容一边写一点东西。</p>
+        <p><strong>这里是黄晓黑的个人内容站。</strong> 我在武汉大学读信息与计算科学，平时做模型实验，也写数学笔记和小说。</p>
       </div>
       <div class="welcome-guide">
         <strong>第一次来？</strong>
@@ -82,14 +72,13 @@
             </div>
             <div>
               <p class="story-meta"><span>小店精选</span><span>阅读约 2 分钟</span></p>
-              <h1>数学、AI，以及把不会的东西认真做一遍</h1>
+              <h1>在数学与 AI 之间做实验</h1>
             </div>
           </header>
 
           <div class="lead-body">
-            <p>我是一个处在数学与人工智能交叉地带的学生。目前首先关注<strong>统计学习</strong>，其次是 <strong>AI4PDE</strong>：前者帮助我理解模型为什么能够学习，后者把这种理解带回微分方程和数值计算。</p>
-            <p>这个网站不只是作品陈列柜。完整、可靠、可以被检验的内容进入“工作”；为了掌握能力而进行的实验进入“习作”；当经验需要被翻译给更多人时，它会出现在“炒作”。</p>
-            <p>你不需要先理解这套分类。下面就是内容。</p>
+            <p>我用数学和实验研究模型如何学习，关注<strong>统计学习</strong>、<strong>语言模型训练</strong>和 <strong>AI4PDE</strong>。</p>
+            <p>我把实验设计、测量结果和代码放在一起，方便自己回看，也方便读者复查。</p>
           </div>
 
           <div class="lead-actions">
@@ -112,7 +101,7 @@
             <div class="entry-copy">
               <p class="entry-meta">持续维护 · 数学 / 机器学习 / AI4PDE</p>
               <h3><a href="https://huangblac.github.io/AI-Math-Docs/" target="_blank" rel="noreferrer">AI-Math-Docs：从数学基础<span class="keep-together">走向 AI4PDE</span></a></h3>
-              <p>一组围绕统计学习理论、优化方法和 AI4PDE <span class="keep-together">建立</span>的公开数学<span class="keep-together">笔记</span>。它记录的不只是结论，也<span class="keep-together">包括</span>概念之间的关系、推导过程和学习路径。</p>
+              <p>公开数学笔记，涵盖统计学习理论、优化方法和 AI4PDE，整理概念之间的联系、推导过程和学习路径。</p>
               <p class="entry-detail">目前最完整的公开成果，也是理解本站专业主线的最好入口。</p>
               <a class="entry-link" href="https://huangblac.github.io/AI-Math-Docs/" target="_blank" rel="noreferrer">进入知识库 <span>↗</span></a>
             </div>
@@ -123,7 +112,7 @@
             <div class="entry-copy">
               <p class="entry-meta">学习与复现 · AI4PDE / 随机特征方法</p>
               <h3><a href="https://github.com/HuangBlac/RFM-PDE" target="_blank" rel="noreferrer">RFM-PDE：偏微分方程的随机特征<span class="keep-together">方法复现</span></a></h3>
-              <p>偏微分方程数值求解的学习与复现，重点是随机特征方法。二维 Poisson 复现的点态绝对误差<span class="keep-together">约 10⁻¹¹</span>。这是对已有方法的复现，<span class="keep-together">不是</span>独立新<span class="keep-together">结果</span>，也还没有论文。</p>
+              <p>用随机特征方法复现二维 Poisson 算例。公开笔记本记录了一次运行，最大点态绝对误差约为 5.59 × 10<sup>−11</sup>。</p>
               <a class="entry-link" href="https://github.com/HuangBlac/RFM-PDE" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
             </div>
           </article>
@@ -133,7 +122,7 @@
             <div class="entry-copy">
               <p class="entry-meta">小规模试点 · 生成模型</p>
               <h3><a href="https://github.com/HuangBlac/DiffusionLLM" target="_blank" rel="noreferrer">DiffusionLLM：从自回归模型<span class="keep-together">适配到 masked denoising</span></a></h3>
-              <p>把 Qwen2.5-0.5B 从自回归适配到 <span class="keep-together">masked denoising</span> 的小规模<span class="keep-together">试点</span>。已有测量结果和明确<span class="keep-together">限度</span>：高掩码预测仍困难，尚不能<span class="keep-together">说明</span><span class="keep-together">连贯</span>生成或质量、速度上的优势。</p>
+              <p>用 Qwen2.5-0.5B Base 比较自回归与掩码去噪训练，测量遮盖比例对词元恢复的影响，并在自由生成中观察到重复和提前终止。</p>
               <a class="entry-link" href="https://github.com/HuangBlac/DiffusionLLM" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
             </div>
           </article>
@@ -145,7 +134,7 @@
               <p>02 / PRACTICE</p>
               <h2 id="practice-title">习作</h2>
             </div>
-            <p>公开训练场：展示问题、版本和下一步，而不是伪装成已经成熟。</p>
+            <p>记录正在进行的实现、实验和下一步计划。</p>
           </header>
 
           <div class="practice-list">
@@ -218,11 +207,11 @@
         </section>
 
         <details class="backroom" id="creative">
-          <summary>当然，你也可以在这个网站上看到一些虽然没什么用，但是有点意思的东西。</summary>
+          <summary>创作与游戏</summary>
           <div>
             <p class="overline">04 / CREATIVE · 小店后门</p>
             <h2>少女乐队、异世界，以及不肯下班的脑洞</h2>
-            <p>这里收录已确认可以公开的非成人创作。作品按完成阶段分开陈列：完结短篇直接展示，草稿与灵感则放在更深一层。</p>
+            <p>这里收录短篇小说、写作草稿和游戏项目。</p>
 
             <section class="game-projects" aria-labelledby="game-projects-title">
               <header class="game-projects-heading">
@@ -275,7 +264,7 @@
             <img src="assets/huangblac-avatar-512.png" alt="丸君占据画面，藤都子害羞地藏在右侧的插画头像" width="512" height="512">
           </div>
           <h2 id="profile-title">黄晓黑 <small>Huang Blac</small></h2>
-          <p>AI与数学交叉学科边缘人物，现为学生，一边做内容一边写一点东西。</p>
+          <p>武汉大学信息与计算科学本科生。关注语言模型训练、统计学习和科学计算。</p>
           <div class="profile-tags" aria-label="关注领域">
             <span>统计学习</span>
             <span>AI4PDE</span>
@@ -323,7 +312,7 @@
             <div><dt>工作</dt><dd>已经形成，可以接受检查。</dd></div>
             <div><dt>习作</dt><dd>正在学习，保留问题和版本。</dd></div>
             <div><dt>炒作</dt><dd>面向真实读者的公共表达。</dd></div>
-            <div><dt>创作</dt><dd>不为功利目标服务的写作。</dd></div>
+            <div><dt>创作</dt><dd>小说、游戏和故事设定。</dd></div>
           </dl>
         </section>
 
@@ -338,13 +327,12 @@
     </div>
 
     <footer class="site-footer">
-      <p><strong>小黑的晓店</strong> · 独立写作，持续施工。</p>
+      <p><strong>小黑的晓店</strong> · 研究笔记与独立创作。</p>
       <a href="#top">回到顶部 ↑</a>
       <p>© 2026 黄晓黑</p>
     </footer>
   </div>
 
-  <script src="navigation.js"></script>
   <script src="site-data.js"></script>
   <script src="article-catalog.js"></script>
   <script src="script.js"></script>

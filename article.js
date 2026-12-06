@@ -18,7 +18,6 @@ const sourceFooter = document.querySelector("[data-article-source-footer]");
 const sourceNote = document.querySelector("[data-article-source-note]");
 const backLinks = document.querySelectorAll("[data-article-back]");
 const contextElement = document.querySelector("[data-article-context]");
-const sectionNavLinks = document.querySelectorAll("[data-section-nav]");
 const readerAside = document.querySelector("[data-reader-aside]");
 const seriesSection = document.querySelector("[data-series-section]");
 const seriesLabel = document.querySelector("[data-series-label]");
@@ -155,11 +154,6 @@ function setupArticleShare() {
 }
 
 function setSectionContext() {
-  sectionNavLinks.forEach((link) => {
-    if (link.dataset.sectionNav === article?.section) link.setAttribute("aria-current", "page");
-    else link.removeAttribute("aria-current");
-  });
-
   if (!article || !section) {
     contextElement.textContent = "站内原文归档";
     readerAside.hidden = true;

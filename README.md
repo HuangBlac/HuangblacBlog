@@ -7,7 +7,7 @@
 - 技术形态：原生 HTML、CSS、JavaScript，保留 `file://` 直接打开能力
 - 发布方式：推送 `main` 后由 GitHub Actions 构建并部署到 GitHub Pages
 
-首页展示公开个人简历。「更多」菜单通往小黑的晓店，内有工作、习作、公共写作、游戏项目和分阶段创作目录。
+首页展示公开个人简历。「更多」直接打开小黑的晓店，内有工作、习作、公共写作、游戏项目和分阶段创作目录。
 绝对没有什么彩蛋，不要瞎琢磨。
 
 ## 本地预览
@@ -91,7 +91,7 @@ Docker 脚本使用 `Dockerfile.ci` 中固定摘要的 PowerShell 7.4 基础镜�
 
 - `index.html`、`resume.css`：公开简历。
 - `explore.html`、`script.js`、`site-data.js`：小店与内容目录、当前关注和精选更新时间。
-- `styles.css`、`navigation.js`：共用样式、导航和旧首页栏目链接的跳转。
+- `styles.css`、`navigation.js`：共用样式与旧首页栏目链接的跳转。
 - `article.html`、`article.css`、`article.js`：统一文章阅读模板和 `file://` 兼容入口；构建时生成正式静态文章 URL。
 - `content/article-catalog.json`：文章元数据唯一来源。
 - `content/`：公共写作与创作 Markdown 正文。
