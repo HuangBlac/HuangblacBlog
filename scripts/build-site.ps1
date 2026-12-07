@@ -69,7 +69,8 @@ $publicFiles = @(
   "gaosongdeng-cup.css",
   "assets/huangblac-avatar-512.png",
   "assets/favicon-32.png",
-  "assets/apple-touch-icon.png"
+  "assets/apple-touch-icon.png",
+  "assets/bf16-fp8-char-gpt-l4.png"
 )
 
 foreach ($fileName in $publicFiles) {
