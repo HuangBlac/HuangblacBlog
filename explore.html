@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="小黑的晓店：黄晓黑关于 AI、数学、内容与写作的个人内容站。">
+  <meta name="description" content="小黑的晓店：黄晓黑关于语言模型训练、低精度算法、数学笔记与独立创作的个人内容站。">
   <meta name="theme-color" content="#262a2f">
   <meta property="og:title" content="小黑的晓店｜黄晓黑的个人内容站">
-  <meta property="og:description" content="黄晓黑关于数学、AI、AI4PDE、公共写作与叙事创作的个人内容站。">
+  <meta property="og:description" content="黄晓黑关于语言模型训练、低精度算法、数学笔记、公共写作与叙事创作的个人内容站。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://huangblac.com/explore.html">
   <meta property="og:image" content="https://huangblac.com/assets/huangblac-avatar-512.png">
@@ -15,7 +15,7 @@
   <meta property="og:site_name" content="小黑的晓店">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="小黑的晓店｜黄晓黑的个人内容站">
-  <meta name="twitter:description" content="黄晓黑关于数学、AI、AI4PDE、公共写作与叙事创作的个人内容站。">
+  <meta name="twitter:description" content="黄晓黑关于语言模型训练、低精度算法、数学笔记、公共写作与叙事创作的个人内容站。">
   <meta name="twitter:image" content="https://huangblac.com/assets/huangblac-avatar-512.png">
   <title>小黑的晓店｜黄晓黑的个人内容站</title>
   <link rel="canonical" href="https://huangblac.com/explore.html">
@@ -37,7 +37,7 @@
           </span>
         </a>
 
-        <p class="masthead-note">数学、AI、公共写作与创作</p>
+        <p class="masthead-note">大模型训练、低精度算法、数学笔记与创作</p>
 
         <nav class="site-navigation" aria-label="主导航">
           <a href="index.html">简历</a>
@@ -48,17 +48,17 @@
 
     <section class="welcome-strip" aria-label="网站简介">
       <div class="welcome-mark" aria-hidden="true">
-        <span>STAT</span>
-        <span>PDE</span>
+        <span>LLM</span>
+        <span>FP8</span>
       </div>
       <div class="welcome-copy">
         <p class="overline">WELCOME / 欢迎光临</p>
-        <p><strong>这里是黄晓黑的个人内容站。</strong> 我在武汉大学读信息与计算科学，平时做模型实验，也写数学笔记和小说。</p>
+        <p><strong>这里是黄晓黑的个人内容站。</strong> 我在武汉大学读信息与计算科学，专注语言模型训练与低精度计算实验，也写数学笔记和短篇小说。</p>
       </div>
       <div class="welcome-guide">
         <strong>第一次来？</strong>
-        <p>先看“工作”了解已经形成的成果；再看“习作”了解我正在怎样学习。</p>
-        <a href="#work">从代表内容开始 →</a>
+        <p>先看“工作”查验已完成的训练对照与评测；再看“习作”了解当前正在推进的实现与测速。</p>
+        <a href="#work">从代表工作开始 →</a>
       </div>
     </section>
 
@@ -71,19 +71,19 @@
               <span data-featured-year>----</span>
             </div>
             <div>
-              <p class="story-meta"><span>小店精选</span><span>阅读约 2 分钟</span></p>
-              <h1>在数学与 AI 之间做实验</h1>
+              <p class="story-meta"><span>小店精选</span><span>研究主线</span></p>
+              <h1>围绕语言模型训练与低精度计算做对照实验</h1>
             </div>
           </header>
 
           <div class="lead-body">
-            <p>我用数学和实验研究模型如何学习，关注<strong>统计学习</strong>、<strong>语言模型训练</strong>和 <strong>AI4PDE</strong>。</p>
-            <p>我把实验设计、测量结果和代码放在一起，方便自己回看，也方便读者复查。</p>
+            <p>我从数学背景切入大模型研发，重点关注<strong>语言模型训练</strong>、<strong>低精度与量化算法</strong>以及<strong>推理系统实测</strong>。</p>
+            <p>每组实验先固定控制变量与待检验判断，分别记录单步吞吐、达到同一验证损失的耗时与真实任务表现，把测量结果和代码边界放在台面上供复查。</p>
           </div>
 
           <div class="lead-actions">
-            <a class="primary-link" href="https://huangblac.github.io/AI-Math-Docs/" target="_blank" rel="noreferrer">阅读 AI-Math-Docs ↗</a>
-            <a href="#practice">查看正在进行的练习 ↓</a>
+            <a class="primary-link" href="#work">查看代表实验 ↓</a>
+            <a href="https://github.com/HuangBlac" target="_blank" rel="noreferrer">访问 GitHub 主页 ↗</a>
           </div>
         </article>
 
@@ -97,23 +97,42 @@
           </header>
 
           <article class="content-entry content-entry-featured">
-            <div class="entry-label">长期知识库</div>
+            <div class="entry-label">训练对照</div>
             <div class="entry-copy">
-              <p class="entry-meta">持续维护 · 数学 / 机器学习 / AI4PDE</p>
-              <h3><a href="https://huangblac.github.io/AI-Math-Docs/" target="_blank" rel="noreferrer">AI-Math-Docs：从数学基础<span class="keep-together">走向 AI4PDE</span></a></h3>
-              <p>公开数学笔记，涵盖统计学习理论、优化方法和 AI4PDE，整理概念之间的联系、推导过程和学习路径。</p>
-              <p class="entry-detail">目前最完整的公开成果，也是理解本站专业主线的最好入口。</p>
-              <a class="entry-link" href="https://huangblac.github.io/AI-Math-Docs/" target="_blank" rel="noreferrer">进入知识库 <span>↗</span></a>
+              <p class="entry-meta">训练实验 · 低精度预训练</p>
+              <h3>低精度预训练的 BF16 与 FP8 对照</h3>
+              <p>在单张 NVIDIA L4 上固定初始权重、样本顺序和学习率调度，在字符级 GPT 的 24 个线性投影中使用 FP8（保留 FP32 主权重与优化器状态），两组各运行 2,000 步并统一用 BF16 计算验证损失。</p>
+              <p class="entry-detail">完成 2,000 步耗时由 382.25 秒（BF16）降至 370.42 秒（FP8），首次达到 1.55 验证损失门槛则分别耗时 133.38 秒与 143.43 秒，区分单步吞吐收益与同质量训练成本。</p>
             </div>
           </article>
 
           <article class="content-entry">
-            <div class="entry-label">小规模试点</div>
+            <div class="entry-label">结项实验</div>
             <div class="entry-copy">
-              <p class="entry-meta">小规模试点 · 生成模型</p>
-              <h3><a href="https://github.com/HuangBlac/DiffusionLLM" target="_blank" rel="noreferrer">DiffusionLLM：从自回归模型<span class="keep-together">适配到 masked denoising</span></a></h3>
-              <p>用 Qwen2.5-0.5B Base 比较自回归与掩码去噪训练，测量遮盖比例对词元恢复的影响，并在自由生成中观察到重复和提前终止。</p>
+              <p class="entry-meta">实验与诊断 · 掩码语言模型</p>
+              <h3><a href="https://github.com/HuangBlac/DiffusionLLM" target="_blank" rel="noreferrer">DiffusionLLM：从自回归模型<span class="keep-together">适配到掩码去噪</span></a></h3>
+              <p>在 Qwen2.5-0.5B Base 上比较自回归与掩码去噪训练（各运行 512 步），100 条开发样本上半遮盖与全遮盖词元恢复准确率分别为 34.53% 与 4.08%，并在固定权重下分离检验训练信号与解码揭示顺序的影响。</p>
               <a class="entry-link" href="https://github.com/HuangBlac/DiffusionLLM" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="content-entry">
+            <div class="entry-label">评测实训</div>
+            <div class="entry-copy">
+              <p class="entry-meta">小组实训 · 音频大模型评测</p>
+              <h3><a href="https://github.com/HuangBlac/SLAI" target="_blank" rel="noreferrer">SLAI：音频大模型的情绪识别<span class="keep-together">与声学证据评测</span></a></h3>
+              <p>在同一批 120 条同台词不同演绎的 CREMA-D 录音上评测 GPT-Audio-1.5，定位高频误判为中性的样本；加入声学摘要对照后，中性预测由 97 条降至 76 条，宏平均 F1 由 0.222 升至 0.268。</p>
+              <a class="entry-link" href="https://github.com/HuangBlac/SLAI" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="content-entry">
+            <div class="entry-label">长期知识库</div>
+            <div class="entry-copy">
+              <p class="entry-meta">持续维护 · 数学 / 机器学习 / 数值方法</p>
+              <h3><a href="https://huangblac.github.io/AI-Math-Docs/" target="_blank" rel="noreferrer">AI-Math-Docs：统计学习、优化<span class="keep-together">与数值方法笔记</span></a></h3>
+              <p>公开数学笔记库，涵盖统计学习理论、优化方法和偏微分方程数值求解，整理推导过程、适用假设与概念脉络。</p>
+              <a class="entry-link" href="https://huangblac.github.io/AI-Math-Docs/" target="_blank" rel="noreferrer">进入知识库 <span>↗</span></a>
             </div>
           </article>
         </section>
@@ -131,23 +150,33 @@
             <article class="practice-entry">
               <span class="entry-number">P—01</span>
               <div>
-                <p class="entry-meta">活跃 · 从零实现</p>
-                <h3>DeepLearning from Scratch</h3>
-                <p>通过线性回归、SVM、决策树和 Transformer Block，把“会调用”推进到“知道内部发生了什么”。</p>
+                <p class="entry-meta">进行中 · 量化与推理框架</p>
+                <h3>vLLM 推理测速与量化算子源码映射</h3>
+                <p>已在 Apple M6 上用 vLLM-Metal 完成 Qwen2.5-0.5B Base 在并发 1 与 4 下的生成与服务吞吐测速（102 与 284 词元/秒），并与离线逐通道 W8 对照；当前继续把核心量化公式逐项对应到 PyTorch 实现。</p>
               </div>
             </article>
 
             <article class="practice-entry">
               <span class="entry-number">P—02</span>
               <div>
-                <p class="entry-meta">进行中 · 生成模型</p>
-                <h3>Diffusion Model / SBGM</h3>
-                <p>从随机微分方程理解扩散模型，目前以实验 notebook 和概念验证为主，尚未整理成稳定结论。</p>
+                <p class="entry-meta">数值复现 · 随机特征方法</p>
+                <h3><a href="https://github.com/HuangBlac/RFM-PDE" target="_blank" rel="noreferrer">RFM-PDE：偏微分方程的随机特征<span class="keep-together">方法复现</span></a></h3>
+                <p>用随机特征方法复现二维 Poisson 算例。公开笔记本记录了一次运行，最大点态绝对误差约为 5.59 × 10<sup>−11</sup>。</p>
               </div>
+              <a class="row-arrow" href="https://github.com/HuangBlac/RFM-PDE" target="_blank" rel="noreferrer" aria-label="打开 RFM-PDE 项目">↗</a>
             </article>
 
             <article class="practice-entry">
               <span class="entry-number">P—03</span>
+              <div>
+                <p class="entry-meta">阶段练习 · 从零实现</p>
+                <h3>DeepLearning from Scratch</h3>
+                <p>通过线性回归、SVM、决策树和 Transformer Block，把“会调用”推进到“知道内部发生了什么”。</p>
+              </div>
+            </article>
+
+            <article class="practice-entry">
+              <span class="entry-number">P—04</span>
               <div>
                 <p class="entry-meta">暂停 · 语言模型训练</p>
                 <h3><a href="https://github.com/HuangBlac/My_nanochat" target="_blank" rel="noreferrer">nanoGPT → nanoChat</a></h3>
@@ -157,31 +186,30 @@
             </article>
 
             <article class="practice-entry">
-              <span class="entry-number">P—04</span>
-              <div>
-                <p class="entry-meta">进行中 · Git 实现练习</p>
-                <h3>build-my-own-git</h3>
-                <p>从对象存储、提交记录和引用等基本机制入手，尝试亲手实现 Git 的核心功能，以代码理解版本控制系统如何工作。</p>
-              </div>
-            </article>
-
-            <article class="practice-entry">
               <span class="entry-number">P—05</span>
               <div>
-                <p class="entry-meta">进行中 · AI4PDE 方法复现</p>
-                <h3>starter-with-AI4PDE</h3>
-                <p>面向 AI4PDE 入门的算法复现与实验仓库；目前只有 PINN 和 DeepRitz 两个项目已有代码，其余内容仍待补充。</p>
+                <p class="entry-meta">归档练习 · 生成模型</p>
+                <h3>Diffusion Model / SBGM</h3>
+                <p>从随机微分方程理解连续扩散模型，保留实验 notebook 与概念验证记录。</p>
               </div>
             </article>
 
             <article class="practice-entry">
               <span class="entry-number">P—06</span>
               <div>
-                <p class="entry-meta">数值复现 · 随机特征方法</p>
-                <h3><a href="https://github.com/HuangBlac/RFM-PDE" target="_blank" rel="noreferrer">RFM-PDE：偏微分方程的随机特征<span class="keep-together">方法复现</span></a></h3>
-                <p>用随机特征方法复现二维 Poisson 算例。公开笔记本记录了一次运行，最大点态绝对误差约为 5.59 × 10<sup>−11</sup>。</p>
+                <p class="entry-meta">阶段练习 · Git 实现练习</p>
+                <h3>build-my-own-git</h3>
+                <p>从对象存储、提交记录和引用等基本机制入手，尝试亲手实现 Git 的核心功能，以代码理解版本控制系统如何工作。</p>
               </div>
-              <a class="row-arrow" href="https://github.com/HuangBlac/RFM-PDE" target="_blank" rel="noreferrer" aria-label="打开 RFM-PDE 项目">↗</a>
+            </article>
+
+            <article class="practice-entry">
+              <span class="entry-number">P—07</span>
+              <div>
+                <p class="entry-meta">暂缓 · AI4PDE 方法复现</p>
+                <h3>starter-with-AI4PDE</h3>
+                <p>面向 AI4PDE 入门的算法复现与实验仓库；已完成 PINN 和 DeepRitz 两个基础算例代码，其余内容暂缓。</p>
+              </div>
             </article>
           </div>
         </section>
@@ -207,7 +235,7 @@
           <div>
             <p class="overline">04 / CREATIVE · 小店后门</p>
             <h2>少女乐队、异世界，以及不肯下班的脑洞</h2>
-            <p>这里收录短篇小说、写作草稿和游戏项目。</p>
+            <p>这里收录短篇小说、写作草稿和游戏项目；日常构思、审稿与改稿流程整理在公开仓库 <a href="https://github.com/HuangBlac/short-story-writing" target="_blank" rel="noreferrer">short-story-writing ↗</a>。</p>
 
             <section class="game-projects" aria-labelledby="game-projects-title">
               <header class="game-projects-heading">
@@ -260,12 +288,12 @@
             <img src="assets/huangblac-avatar-512.png" alt="丸君占据画面，藤都子害羞地藏在右侧的插画头像" width="512" height="512">
           </div>
           <h2 id="profile-title">黄晓黑 <small>Huang Blac</small></h2>
-          <p>武汉大学信息与计算科学本科生。关注语言模型训练、统计学习和科学计算。</p>
+          <p>武汉大学信息与计算科学本科生。关注大模型训练、低精度算法与推理系统。</p>
           <div class="profile-tags" aria-label="关注领域">
+            <span>大模型训练</span>
+            <span>低精度算法</span>
+            <span>PyTorch / vLLM</span>
             <span>统计学习</span>
-            <span>AI4PDE</span>
-            <span>Python</span>
-            <span>公共写作</span>
             <span>少女乐队</span>
           </div>
         </section>
@@ -295,8 +323,9 @@
 
           <noscript>
             <ol class="focus-list">
-              <li><span>01</span><strong>统计学习</strong></li>
-              <li><span>02</span><strong>AI4PDE</strong></li>
+              <li><span>01</span><strong>语言模型训练</strong></li>
+              <li><span>02</span><strong>低精度与量化算法</strong></li>
+              <li><span>03</span><strong>推理框架与评测</strong></li>
             </ol>
           </noscript>
         </section>
