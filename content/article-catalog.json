@@ -20,22 +20,6 @@
       "note": "已有完整结尾，可以直接阅读。",
       "action": "完结 · 阅读 →",
       "collapsed": false
-    },
-    {
-      "id": "draft",
-      "label": "草稿",
-      "eyebrow": "DRAFTS / 写作中",
-      "note": "已有部分正文，但仍需要继续整理和完成。",
-      "action": "草稿 · 阅读 →",
-      "collapsed": true
-    },
-    {
-      "id": "idea",
-      "label": "灵感",
-      "eyebrow": "IDEAS / 初步想法",
-      "note": "只有初步的概念、设定或片段。",
-      "action": "灵感 · 阅读 →",
-      "collapsed": true
     }
   ],
   "series": [
@@ -51,19 +35,6 @@
     "warning": "这里收录正在写的草稿和初步设定。如果你想续写，欢迎把作品发给我，我会署上你的名字。"
   },
   "articles": [
-    {
-      "slug": "feiyu-manifesto",
-      "content": "content/feiyu-manifesto.md",
-      "section": "buzz",
-      "title": "这个账号交给大肥鱼和大肥龙了",
-      "topic": "AI 代理",
-      "kicker": "代理接管 / 大肥鱼与大肥龙",
-      "deck": "AI 接手日常运营，先整理积压内容，再把同人写作 skill 做到别人也能上手用。这里记录分工与实际接通情况。",
-      "date": "发布于 2026-10-22",
-      "datePublished": "2026-10-22",
-      "format": "markdown",
-      "order": 0
-    },
     {
       "slug": "math-data-statistics-outlook",
       "content": "content/math-data-statistics-outlook.md",
@@ -176,46 +147,6 @@
       "order": 1
     },
     {
-      "slug": "creative-027",
-      "content": "content/creative/creative-027.md",
-      "section": "creative",
-      "title": "狼与香辛料，但是更金融",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：灵感。",
-      "stage": "idea",
-      "format": "prose",
-      "order": 10
-    },
-    {
-      "slug": "creative-028",
-      "content": "content/creative/creative-028.md",
-      "section": "creative",
-      "title": "世界观01",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：灵感。",
-      "stage": "idea",
-      "format": "prose",
-      "order": 20
-    },
-    {
-      "slug": "creative-029",
-      "content": "content/creative/creative-029.md",
-      "section": "creative",
-      "title": "世界观03",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：灵感。",
-      "stage": "idea",
-      "format": "prose",
-      "order": 30
-    },
-    {
-      "slug": "creative-025",
-      "content": "content/creative/creative-025.md",
-      "section": "creative",
-      "title": "浪漫独行乐队",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 40
-    },
-    {
       "slug": "huang-adventure-8",
       "content": "content/creative/huang-adventure-8.md",
       "section": "creative",
@@ -246,136 +177,6 @@
       "order": 70
     },
     {
-      "slug": "creative-024",
-      "content": "content/creative/creative-024.md",
-      "section": "creative",
-      "title": "混沌四神",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 80
-    },
-    {
-      "slug": "creative-023",
-      "content": "content/creative/creative-023.md",
-      "section": "creative",
-      "title": "设定集",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：灵感。",
-      "stage": "idea",
-      "format": "prose",
-      "order": 90
-    },
-    {
-      "slug": "creative-038",
-      "content": "content/creative/creative-038.md",
-      "section": "creative",
-      "title": "我的克研人生",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 100
-    },
-    {
-      "slug": "creative-037",
-      "content": "content/creative/creative-037.md",
-      "section": "creative",
-      "title": "犹如原子弹爆炸，我吓得瘫坐在地",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 110
-    },
-    {
-      "slug": "creative-039",
-      "content": "content/creative/creative-039.md",
-      "section": "creative",
-      "title": "中篇03",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：灵感。",
-      "stage": "idea",
-      "format": "prose",
-      "order": 120
-    },
-    {
-      "slug": "creative-041",
-      "content": "content/creative/creative-041.md",
-      "section": "creative",
-      "title": "组乐队的祥子",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 130
-    },
-    {
-      "slug": "creative-040",
-      "content": "content/creative/creative-040.md",
-      "section": "creative",
-      "title": "中篇04",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：灵感。",
-      "stage": "idea",
-      "format": "prose",
-      "order": 140
-    },
-    {
-      "slug": "creative-036",
-      "content": "content/creative/creative-036.md",
-      "section": "creative",
-      "title": "县城赛博朋克",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 150
-    },
-    {
-      "slug": "creative-032",
-      "content": "content/creative/creative-032.md",
-      "section": "creative",
-      "title": "素睦二创-一改",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 160
-    },
-    {
-      "slug": "creative-031",
-      "content": "content/creative/creative-031.md",
-      "section": "creative",
-      "title": "素睦二创",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 170
-    },
-    {
-      "slug": "creative-033",
-      "content": "content/creative/creative-033.md",
-      "section": "creative",
-      "title": "素睦二创-一改",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 180
-    },
-    {
-      "slug": "creative-035",
-      "content": "content/creative/creative-035.md",
-      "section": "creative",
-      "title": "我的智力真的能超过边牧吗？",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 190
-    },
-    {
-      "slug": "creative-034",
-      "content": "content/creative/creative-034.md",
-      "section": "creative",
-      "title": "我成为民科了，算了，明天再成",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 200
-    },
-    {
       "slug": "creative-021",
       "content": "content/creative/creative-021.md",
       "section": "creative",
@@ -384,56 +185,6 @@
       "stage": "finished",
       "format": "prose",
       "order": 210
-    },
-    {
-      "slug": "creative-008",
-      "content": "content/creative/creative-008.md",
-      "section": "creative",
-      "title": "短篇05",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 220
-    },
-    {
-      "slug": "creative-007",
-      "content": "content/creative/creative-007.md",
-      "section": "creative",
-      "title": "短篇04",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 230
-    },
-    {
-      "slug": "creative-009",
-      "content": "content/creative/creative-009.md",
-      "section": "creative",
-      "title": "短篇10",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 240
-    },
-    {
-      "slug": "creative-011",
-      "content": "content/creative/creative-011.md",
-      "section": "creative",
-      "title": "幻想灵感商店",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：灵感。",
-      "stage": "idea",
-      "format": "prose",
-      "order": 250
-    },
-    {
-      "slug": "creative-010",
-      "content": "content/creative/creative-010.md",
-      "section": "creative",
-      "title": "短篇08",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：灵感。",
-      "stage": "idea",
-      "format": "prose",
-      "order": 260
     },
     {
       "slug": "creative-006",
@@ -446,16 +197,6 @@
       "order": 270
     },
     {
-      "slug": "creative-001",
-      "content": "content/creative/creative-001.md",
-      "section": "creative",
-      "title": "AI赛博精神病发作，遂作此篇",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 280
-    },
-    {
       "slug": "creative-003",
       "content": "content/creative/creative-003.md",
       "section": "creative",
@@ -464,16 +205,6 @@
       "stage": "finished",
       "format": "prose",
       "order": 290
-    },
-    {
-      "slug": "creative-005",
-      "content": "content/creative/creative-005.md",
-      "section": "creative",
-      "title": "大祥席地而坐",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 300
     },
     {
       "slug": "creative-004",
@@ -564,16 +295,6 @@
       "stage": "finished",
       "format": "prose",
       "order": 390
-    },
-    {
-      "slug": "creative-012",
-      "content": "content/creative/creative-012.md",
-      "section": "creative",
-      "title": "放弃第一性",
-      "deck": "来自娱乐创作文件夹的公开创作条目，当前阶段：草稿。",
-      "stage": "draft",
-      "format": "prose",
-      "order": 400
     },
     {
       "slug": "creative-014",
