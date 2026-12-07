@@ -260,6 +260,32 @@ function renderInline(value) {
     );
 }
 
+function isImageLine(line) {
+  return /^!\[[^\]]*\]\([^)\s]+\)$/.test(line.trim());
+}
+
+function isLocalArticleAsset(src) {
+  return /^assets\/[a-z0-9][a-z0-9./-]*\.(?:png|jpe?g|webp|gif)$/i.test(src) && !src.includes("..");
+}
+
+function renderArticleImage(alt, src) {
+  if (!isLocalArticleAsset(src)) {
+    const fallback = document.createElement("p");
+    fallback.textContent = alt;
+    return fallback;
+  }
+
+  const figure = document.createElement("figure");
+  const image = document.createElement("img");
+  const caption = document.createElement("figcaption");
+  figure.className = "article-figure";
+  image.alt = alt;
+  image.src = resolveSiteHref(src);
+  caption.textContent = alt;
+  figure.append(image, caption);
+  return figure;
+}
+
 function isBlockStart(line) {
   const trimmed = line.trim();
   return (
@@ -267,7 +293,8 @@ function isBlockStart(line) {
     /^>\s?/.test(trimmed) ||
     /^[-*]\s+/.test(trimmed) ||
     /^\d+\.\s+/.test(trimmed) ||
-    trimmed.startsWith("```")
+    trimmed.startsWith("```") ||
+    isImageLine(trimmed)
   );
 }
 
@@ -326,6 +353,13 @@ function renderMarkdown(source, articleTitle, preserveSourceParagraphs = false) 
       const quote = document.createElement("blockquote");
       quote.innerHTML = renderInline(quoteLines.join(" "));
       fragment.append(quote);
+      continue;
+    }
+
+    const imageMatch = trimmed.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/);
+    if (imageMatch) {
+      fragment.append(renderArticleImage(imageMatch[1], imageMatch[2]));
+      index += 1;
       continue;
     }
 

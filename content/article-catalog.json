@@ -36,6 +36,19 @@
   },
   "articles": [
     {
+      "slug": "bf16-fp8-char-gpt-l4",
+      "content": "content/bf16-fp8-char-gpt-l4.md",
+      "section": "buzz",
+      "title": "低精度预训练的 BF16 与 FP8 对照",
+      "topic": "低精度预训练",
+      "kicker": "训练实验 / 低精度预训练",
+      "deck": "在单张 NVIDIA L4 上固定初始权重、样本顺序和学习率调度，比较字符级 GPT 在 BF16 与 FP8 下的固定步数耗时与到达同一验证损失的时间。",
+      "date": "首发于博客 2026-12-07",
+      "datePublished": "2026-12-07",
+      "format": "markdown",
+      "order": 0
+    },
+    {
       "slug": "math-data-statistics-outlook",
       "content": "content/math-data-statistics-outlook.md",
       "section": "buzz",
