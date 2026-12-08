@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360">
+  <!-- Wax paper wrap around bottom -->
+  <path d="M58 205 L302 205 L286 306 Q280 322 258 322 L102 322 Q80 322 74 306 Z" fill="#F8F3E3" stroke="#C9B996" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M76 232 L284 232 L278 258 L82 258 Z" fill="#E9C46A" opacity="0.55"/>
+  <path d="M84 276 L276 276 L272 296 L88 296 Z" fill="#E9C46A" opacity="0.55"/>
+  <!-- Bottom bun -->
+  <path d="M68 212 Q68 242 180 242 Q292 242 292 212 L286 196 L74 196 Z" fill="#D99B52" stroke="#8C5422" stroke-width="4"/>
+  <!-- Lower patty -->
+  <rect x="64" y="176" width="232" height="24" rx="10" fill="#6E3B23" stroke="#422112" stroke-width="4"/>
+  <!-- Melted cheese slice -->
+  <path d="M64 168 L296 168 L272 192 L222 174 L176 198 L128 174 L84 190 Z" fill="#F4C430" stroke="#B58316" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Upper patty -->
+  <rect x="68" y="148" width="224" height="24" rx="10" fill="#7A4228" stroke="#422112" stroke-width="4"/>
+  <!-- Pickle hint -->
+  <ellipse cx="122" cy="146" rx="22" ry="6" fill="#5D8C48" stroke="#375927" stroke-width="2.5"/>
+  <ellipse cx="234" cy="146" rx="22" ry="6" fill="#5D8C48" stroke="#375927" stroke-width="2.5"/>
+  <!-- Slightly crooked top bun -->
+  <path d="M68 148 Q64 78 176 74 Q290 74 294 146 Q240 154 180 152 Q115 150 68 148 Z" fill="#E3A45B" stroke="#8C5422" stroke-width="4"/>
+  <!-- Sesame seeds -->
+  <ellipse cx="136" cy="102" rx="6" ry="3" transform="rotate(-18 136 102)" fill="#FFF2D6"/>
+  <ellipse cx="178" cy="94" rx="6" ry="3" transform="rotate(10 178 94)" fill="#FFF2D6"/>
+  <ellipse cx="222" cy="105" rx="6" ry="3" transform="rotate(22 222 105)" fill="#FFF2D6"/>
+  <ellipse cx="156" cy="120" rx="5.5" ry="2.8" transform="rotate(8 156 120)" fill="#FFF2D6"/>
+  <ellipse cx="204" cy="122" rx="5.5" ry="2.8" transform="rotate(-14 204 122)" fill="#FFF2D6"/>
+</svg>
