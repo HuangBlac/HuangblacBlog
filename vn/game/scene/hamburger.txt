@@ -1,0 +1,140 @@
+; ============================================================
+; 《汉堡小故事》 WebGAL_MyGO 正式剧本（Live2D + Mortis 表情版）
+; 原文来源：Notion 2026-12-08 精修版
+; 立绘模型：ave_mujica/mutsumi/school_winter (含 Bestdori 官方 Mortis 动作表情) & sakiko/school_winter
+; ============================================================
+
+changeBg:bg_fastfood_rain.jpg -next;
+changeFigure:ave_mujica/mutsumi/school_winter/model.json -left -id=mutsumi -motion=mortis_idle01 -expression=mortis_default -next;
+若叶睦:「我只有两岁，我要吃汉堡。」;
+
+changeFigure:ave_mujica/sakiko/school_winter/model.json -right -id=sakiko -motion=sakiko_idle01 -expression=sakiko_odoodo01 -next;
+:这里是车站北口转角处的廉价快餐店，晚上九点四十分。;
+
+丰川祥子:「像是森美奈美最近接的某部家庭伦理剧的台词，或者是睦在背什么奇怪的声乐发声练习。」;
+
+changeFigure:ave_mujica/sakiko/school_winter/model.json -right -id=sakiko -motion=sakiko_serious01 -expression=sakiko_serious01 -next;
+丰川祥子:「你今年十六岁。」;
+
+changeFigure:ave_mujica/mutsumi/school_winter/model.json -left -id=mutsumi -motion=mortis_sad02 -expression=mortis_sad02 -next;
+若叶睦:「可是妈妈不让我吃，」;
+:睦继续往下背。;
+若叶睦:「她说，汉堡是不健康的东西。」;
+
+:事实上，若叶家会安排营养师，用精确到克的电子秤称量睦餐盘里的蛋白质与维生素摄入。;
+:森美奈美的眼线大概就藏在附近，随时阻止若叶家的大小姐摄入过量反式脂肪酸。;
+
+changeFigure:ave_mujica/sakiko/school_winter/model.json -right -id=sakiko -motion=sakiko_sigh01 -expression=sakiko_serious02 -next;
+丰川祥子:「既然知道美奈美阿姨不准，你刚才在自助点餐机前按什么确认？」;
+
+changeBg:cg_burger_box.jpg -next;
+changeFigure:none -id=mutsumi -next;
+changeFigure:none -id=sakiko -next;
+:祥子垂下眼，扫过塑料托盘上的热敏小票——双层吉士汉堡，三百八十日元。;
+
+changeBg:bg_fastfood_rain.jpg -next;
+changeFigure:ave_mujica/mutsumi/school_winter/model.json -left -id=mutsumi -motion=mortis_smile03 -expression=mortis_smile02 -next;
+changeFigure:ave_mujica/sakiko/school_winter/model.json -right -id=sakiko -motion=sakiko_serious01 -expression=sakiko_serious01 -next;
+:睦在座位上极轻微地晃了一下，接着下巴忽然往上扬了一点;
+
+changeFigure:ave_mujica/mutsumi/school_winter/model.json -left -id=mutsumi -motion=mortis_smile02 -expression=mortis_smile02 -next;
+若叶睦:「可是我觉得不对！汉堡明明是世界上最快乐的东西。它有面包，有肉肉，还有香香的芝士!」;
+
+changeFigure:ave_mujica/sakiko/school_winter/model.json -right -id=sakiko -motion=sakiko_angry01 -expression=sakiko_angry01 -next;
+:听到「快乐」两个字从那张嘴里吐出来的瞬间，祥子忍不住捏瘪了手里的纸杯。;
+setTempAnimation:[{"position":{"x":0,"y":0},"duration":0},{"position":{"x":-75,"y":0},"duration":260},{"position":{"x":85,"y":0},"duration":420},{"position":{"x":0,"y":0},"duration":260}] -target=sakiko -next;
+:她往四周扫了一眼，仿佛丰川家那些早已与她无关的管家会突然从印着「可燃垃圾」的分类桶后面钻出来，目睹这一场不成体统的闹剧。;
+
+changeFigure:ave_mujica/sakiko/school_winter/model.json -right -id=sakiko -motion=sakiko_angry02 -expression=sakiko_angry02 -next;
+setAnimation:shake -target=bg-main -next;
+:祥子压低声音，手掌在塑料桌面上重重一拍。;
+丰川祥子:「若叶睦，把祐天寺发在群里的垃圾短视频从你脑子里删掉!」;
+
+changeFigure:ave_mujica/mutsumi/school_winter/model.json -left -id=mutsumi -motion=mutsumi_sad01 -expression=mutsumi_sad01 -next;
+:那种古怪的、借来的语调像被拔掉电源的电视机一样瞬间消失。;
+
+changeBg:cg_burger_box.jpg -next;
+changeFigure:none -id=mutsumi -next;
+changeFigure:none -id=sakiko -next;
+:她重新垂下眼睫，注视着两人之间那个方形纸盒。;
+:一滴析出的油脂正从盒底的折角处慢慢晕开，在硬纸板上浸出一个拇指大小的深色圆斑。;
+
+changeBg:bg_fastfood_rain.jpg -next;
+changeFigure:ave_mujica/mutsumi/school_winter/model.json -left -id=mutsumi -motion=mortis_sad03 -expression=mortis_sad03 -next;
+changeFigure:ave_mujica/sakiko/school_winter/model.json -right -id=sakiko -motion=sakiko_sigh01 -expression=sakiko_sigh01 -next;
+:最后两句换回了她原本轻若灰尘的腔调。;
+若叶睦:「它每天孤零零地躺在盒子里，等着我去拯救它。我不去吃它，它一定会很伤心的。」;
+
+:后厨的炸锅恰好在此时发出一阵尖锐的蜂鸣，热油劈里啪啦地响，像窗外的雨声。;
+setTransform:{"brightness":0.6,"saturation":0.82} -target=bg-main -duration=800 -next;
+:事实上，外面真的在下雨。雨水夹杂着冷气顺着门缝一缕一缕灌进店里，头顶刻意调暗的灯光隔着眼皮显得发灰。;
+
+changeFigure:none -id=mutsumi -next;
+changeFigure:ave_mujica/sakiko/school_winter/model.json -right -id=sakiko -motion=sakiko_sad01 -expression=sakiko_sad01 -next;
+:她今天放学后直接去了客服中心，戴着耳麦连续说了四个小时的敬语，又赶去地下排练室，乐队成员磨合得差强人意。;
+:制服口袋里揣着昨晚超市打折时买豆芽菜剩下的收据，卡里的余额还剩三百六十日元。;
+
+changeFigure:ave_mujica/mutsumi/school_winter/model.json -left -id=mutsumi -motion=mortis_idle01 -expression=mortis_default -next;
+:桌角睦的手机震动了一下，屏幕亮起，锁屏界面跳出一条简短的预览：「妈妈：车停在全家对面。别淋湿。」;
+
+changeFigure:ave_mujica/mutsumi/school_winter/model.json -left -id=mutsumi -motion=mutsumi_bye01 -expression=mortis_default -next;
+若叶睦:「我得走了。」;
+:睦拿起靠在腿边的七弦吉他包站起身，自始至终没有碰那个纸盒一下。;
+
+changeFigure:ave_mujica/sakiko/school_winter/model.json -right -id=sakiko -motion=sakiko_serious02 -expression=sakiko_serious02 -next;
+丰川祥子:「拿上你的东西。」;
+:祥子盯着她。;
+
+changeFigure:ave_mujica/mutsumi/school_winter/model.json -left -id=mutsumi -motion=mortis_sad01 -expression=mortis_sad01 -next;
+:睦站在卡座边，背着那把几乎有她半个人高的琴，低头看着祥子。;
+若叶睦:「妈妈不让我吃汉堡，她会生气的。」;
+
+丰川祥子:「那就扔进那边的垃圾桶里。」;
+
+changeFigure:ave_mujica/mutsumi/school_winter/model.json -left -id=mutsumi -motion=mortis_sad02 -expression=mortis_sad02 -next;
+若叶睦:「汉堡会伤心。」;
+:睦认真地说。;
+
+changeBg:cg_burger_box.jpg -next;
+setTransform:{"brightness":1,"saturation":1} -target=bg-main -duration=0 -next;
+changeFigure:none -id=mutsumi -next;
+changeFigure:none -id=sakiko -next;
+:她们隔着制冰机单调的轰鸣声，以及从纸盒缝隙里一丝一缕漏出来的、烤芝麻与牛肉饼的热气对视着。;
+:谁也没有再说话;
+
+changeBg:bg_fastfood_rain.jpg -next;
+setTransform:{"brightness":0.65,"saturation":0.85} -target=bg-main -duration=0 -next;
+changeFigure:ave_mujica/sakiko/school_winter/model.json -right -id=sakiko -motion=sakiko_sad01 -expression=sakiko_sigh01 -next;
+:睦转过身，推开快餐店的玻璃门。门廊上的电子迎宾铃发出一串塑料感十足的「叮咚」声。;
+:隔着被雨水冲刷得模糊不清的落地窗，街对面一辆黑色埃尔法的双闪灯在夜色里亮了两下，无声地吞没了那个瘦小的身影，随即汇入东京夜晚湿漉漉的车流。;
+
+:祥子在卡座里又独自坐了一分钟。;
+
+changeFigure:ave_mujica/sakiko/school_winter/model.json -center -id=sakiko -motion=sakiko_thinking01 -expression=sakiko_thinking01 -next;
+:她伸出手，指尖原本搭在托盘边缘，像是准备起身把它端去回收台。但她的手在中途停住了，转而勾住纸盒的一角，将它轻轻拽到了自己面前。;
+
+changeBg:cg_burger_open.jpg -next;
+setTransform:{"brightness":1,"saturation":1} -target=bg-main -duration=0 -next;
+changeFigure:none -id=sakiko -next;
+:掀开纸盒卡扣的时候，发出一声轻响。;
+:里面的芝士片边缘已经有些冷硬，黏在黄白相间的防油蜡纸上。它看上去和点餐机灯箱广告上那个饱满多汁的图案毫无关系，扁塌、廉价，上层的面包还被压歪了一点。;
+changeBg:bg_fastfood_rain.jpg -next;
+changeFigure:ave_mujica/sakiko/school_winter/model.json -center -id=sakiko -motion=sakiko_shame01 -expression=sakiko_shame01 -next;
+setTransform:{"brightness":0.65,"saturation":0.85} -target=bg-main -duration=300 -next;
+changeFigure:prop_burger.svg -center -id=burger -next;
+setTempAnimation:[{"position":{"x":0,"y":220},"scale":{"x":0.3,"y":0.3},"duration":0},{"position":{"x":0,"y":-155},"scale":{"x":0.34,"y":0.34},"duration":320},{"position":{"x":-22,"y":-170},"scale":{"x":0.33,"y":0.33},"duration":160},{"position":{"x":20,"y":-155},"scale":{"x":0.32,"y":0.32},"duration":160},{"position":{"x":0,"y":180},"scale":{"x":0.3,"y":0.3},"duration":280}] -target=burger -next;
+:祥子用蜡纸裹住汉堡的一角，确认柜台里的店员正低头擦拭咖啡机，才低下头，极快地咬了一口。;
+
+changeFigure:none -id=burger -next;
+:肉饼很咸，酸黄瓜的卤水味重得发苦，干冷的面包屑粘在上颚上，要咽下去甚至有些费力。;
+:唯有夹在里面的芝士还是温的，甚至带出一丝甜味。;
+
+changeFigure:ave_mujica/sakiko/school_winter/model.json -center -id=sakiko -motion=sakiko_sad02 -expression=sakiko_sad02 -next;
+:骗人，一点也不快乐;
+:右手在桌下把那张写着「三百八十日元」的小票一点一点折成极小的方块。;
+
+changeFigure:none -id=sakiko -next;
+:她还是把剩下的大半个汉堡连着蜡纸重新叠好，放回那个四四方方的盒子里，塞进书包最里层拉好拉链，抱在怀里贴着胸口。;
+:推门，走进了外面的雨里。;
+
+end;

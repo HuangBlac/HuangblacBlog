@@ -83,6 +83,11 @@ foreach ($fileName in $publicFiles) {
   Copy-Item -LiteralPath $sourcePath -Destination $destinationPath
 }
 
+$vnSource = Join-Path $projectRoot "vn"
+if (Test-Path -LiteralPath $vnSource -PathType Container) {
+  Copy-Item -Recurse -Force -LiteralPath $vnSource -Destination (Join-Path $resolvedOutput "vn")
+}
+
 $utf8WithoutBom = New-Object System.Text.UTF8Encoding($false)
 
 function ConvertTo-HtmlAttribute([string]$value) {

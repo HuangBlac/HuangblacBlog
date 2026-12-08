@@ -1,0 +1,15 @@
+Game_name: 汉堡小故事;
+Game_key: HamburgerStoryMyGO;
+Title_img: bg_fastfood_rain.jpg;
+Title_bgm: s_Title.mp3;
+Game_Logo: WebGalEnter.webp;
+Enable_Appreciation: true;
+Enable_Continue: true;
+Enable_flowchart: true;
+Show_panic: true;
+Default_Language: zh_CN;
+Legacy_Expression_Blend_Mode: true;
+Positioning_Type: M_3_1_0;
+Stage_Width: 2560;
+Stage_Height: 1440;
+Auto_Rotate: true;
