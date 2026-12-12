@@ -49,7 +49,7 @@
     <section class="welcome-strip" aria-label="网站简介">
       <div class="welcome-mark" aria-hidden="true">
         <span>LLM</span>
-        <span>W3</span>
+        <span>3 位</span>
       </div>
       <div class="welcome-copy">
         <p class="overline">WELCOME / 欢迎光临</p>
@@ -58,7 +58,7 @@
       <div class="welcome-guide">
         <strong>第一次来？</strong>
         <p>从 Qwen3-4B 的数学解题实验开始，看看量化如何影响生成速度和推理准确率。</p>
-        <a href="#work">从代表工作开始 →</a>
+        <a href="#work">读实验报告 ↓</a>
       </div>
     </section>
 
@@ -77,13 +77,9 @@
           </header>
 
           <div class="lead-body">
-            <p>我把 Qwen3-4B 的权重量化到 3 位。在 A100 上，固定输出长度时，模型每秒能生成的词元多了约 <strong>32%</strong>。换成让模型自己决定何时结束解题，结果就复杂了。</p>
-            <p>同样的 256 道数学题，换两个采样种子各测一轮。量化后，两轮里模型都写得更长、答对的题更少。把生成速度也算进去，每分钟答对的题数一轮从 <strong>11.49 降到 10.26</strong>，另一轮从 <strong>11.17 升到 11.51</strong>。</p>
-          </div>
-
-          <div class="lead-actions">
-            <a class="primary-link" href="https://github.com/HuangBlac/low-precision-llm">low-precision-llm 项目仓库 ↗</a>
-            <a href="https://github.com/HuangBlac" target="_blank" rel="noreferrer">访问 GitHub 主页 ↗</a>
+            <p>我把 Qwen3-4B 的权重量化到 3 位。在同一张显卡上生成同样长的文本，模型每秒能写出的词元多了约 <strong>32%</strong>。可一旦让它自己决定一道题要写多长，速度上的优势就未必能保住。</p>
+            <p>同一批 256 道数学题测了两轮。压缩后，模型两轮都写得更长，答对的题也更少。算下来，每分钟答对的题数一轮从 <strong>11.49 降到 10.26</strong>，另一轮从 <strong>11.17 升到 11.51</strong>。</p>
+            <p>只测生成速度，会漏掉量化带来的两个变化：模型要写多长才肯停笔，以及写完之后能不能答对。</p>
           </div>
         </article>
 
@@ -93,47 +89,40 @@
               <p>01 / WORK</p>
               <h2 id="work-title">工作</h2>
             </div>
-            <p>相对完整、结论可靠，能够被阅读、<span class="keep-together">使用或检查的成果。</span></p>
+            <p>三篇实验报告，分别讨论解题、续写和听辨情绪。</p>
           </header>
 
           <article class="content-entry content-entry-featured">
             <div class="entry-label">数学推理</div>
             <div class="entry-copy">
-              <p class="entry-meta">Qwen3-4B · 权重量化</p>
-              <h3><a href="https://github.com/HuangBlac/low-precision-llm">前面都算对了，下一步还会出错吗？</a></h3>
-              <p>如果两个模型从头各自解题，它们可能选了不同的解法。为了比较同一步，我在 508 道题上分别给原版和量化版相同的正确推导，再检查它们接下来的第一项数学推断。</p>
-              <p class="entry-detail">这一步被判错的比例，BF16 原版为 6.99%，3 位权重量化版为 14.57%。我接下来想弄清楚，模型出错后要多花多少步才能回到正确解法。</p>
-              <a class="entry-link" href="https://github.com/HuangBlac/low-precision-llm/blob/main/docs/总实验报告.md" target="_blank" rel="noreferrer">阅读总实验报告 <span>↗</span></a>
+              <h3>模型多写的那些步骤，出现在解出答案之前还是之后？</h3>
+              <p>读模型的解题过程时，我最想分清两种情况。模型是算出答案后反复检查，还是在求解时就绕了远路？</p>
+              <p>我挑出 73 对回答。原版和 3 位量化版都答对了同一道题，量化版至少多写了 1,024 个词元，而且两边都能找到模型第一次推导出并采纳正确答案的位置。</p>
+              <p>把这些回答多写的内容加起来，约 <strong>61% 出现在解出之前</strong>，其余 39% 出现在解出之后。即使模型一算对就停笔，这批回答中大半的额外篇幅也会留下来。</p>
+              <p>那解出之前发生了什么？我另取 508 道题，给两个版本看完全相同的正确推导，再检查各自接下来的第一步。原版这一步被判错的比例是 <strong>6.99%</strong>，量化版是 <strong>14.57%</strong>。</p>
+              <p>即使前面每一步都对，量化版也更容易在下一步出错。至于这些错误让模型多写了多少，还得看它后来有没有发现错误，又是怎么改的。</p>
             </div>
           </article>
 
           <article class="content-entry">
-            <div class="entry-label">结项实验</div>
+            <div class="entry-label">语言模型</div>
             <div class="entry-copy">
-              <p class="entry-meta">实验与诊断 · 掩码语言模型</p>
-              <h3><a href="https://github.com/HuangBlac/DiffusionLLM" target="_blank" rel="noreferrer">DiffusionLLM：从自回归模型<span class="keep-together">适配到掩码去噪</span></a></h3>
-              <p>在 Qwen2.5-0.5B Base 上比较自回归与掩码去噪训练（各运行 512 步），100 条开发样本上半遮盖与全遮盖词元恢复准确率分别为 34.53% 与 4.08%，并在固定权重下分离检验训练信号与解码揭示顺序的影响。</p>
-              <a class="entry-link" href="https://github.com/HuangBlac/DiffusionLLM" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+              <h3>会做填空，离写出一整段话还有多远？</h3>
+              <p>把一段话遮住一半，剩下的字词能提示句子在说什么。要是只给上文，把整段续文都留空，模型还能从哪里下笔？</p>
+              <p>我让 Qwen2.5-0.5B Base 练习补全缺失的文字。训练 512 步后，在同一批 100 条样本上，给它看一半续文，它能填对 <strong>34.53%</strong> 的空位。把续文全部遮住，它能填对 <strong>4.08%</strong>。</p>
+              <p>起步之后，模型还得靠自己写下的内容往下填。我又选了 8 段上文，分别在模型填过 16、32 和 48 个位置时停下来。保留同样的空位，把已经填过的地方换回原文，三次比较中，模型都更容易预测剩下的内容。</p>
+              <p>一段话可以有很多种写法，和原文不同也可能写得通顺。真正让我在意的是，模型自由续写时还出现了重复、残句和提前结束。只看它能填对多少空，很容易忽略它写下的前半句，能不能给后半句提供有用的线索。</p>
             </div>
           </article>
 
           <article class="content-entry">
-            <div class="entry-label">评测实训</div>
+            <div class="entry-label">语音情绪</div>
             <div class="entry-copy">
-              <p class="entry-meta">小组实训 · 音频大模型评测</p>
-              <h3><a href="https://github.com/HuangBlac/SLAI" target="_blank" rel="noreferrer">SLAI：音频大模型的情绪识别<span class="keep-together">与声学证据评测</span></a></h3>
-              <p>在同一批 120 条同台词不同演绎的 CREMA-D 录音上评测 GPT-Audio-1.5，定位高频误判为中性的样本；加入声学摘要对照后，中性预测由 97 条降至 76 条，宏平均 F1 由 0.222 升至 0.268。</p>
-              <a class="entry-link" href="https://github.com/HuangBlac/SLAI" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-            </div>
-          </article>
-
-          <article class="content-entry">
-            <div class="entry-label">长期知识库</div>
-            <div class="entry-copy">
-              <p class="entry-meta">持续维护 · 数学 / 机器学习 / 数值方法</p>
-              <h3><a href="https://huangblac.github.io/AI-Math-Docs/" target="_blank" rel="noreferrer">AI-Math-Docs：统计学习、优化<span class="keep-together">与数值方法笔记</span></a></h3>
-              <p>公开数学笔记库，涵盖统计学习理论、优化方法和偏微分方程数值求解，整理推导过程、适用假设与概念脉络。</p>
-              <a class="entry-link" href="https://huangblac.github.io/AI-Math-Docs/" target="_blank" rel="noreferrer">进入知识库 <span>↗</span></a>
+              <h3>少说了 21 次“中性”，为什么只多答对 3 次？</h3>
+              <p>我们选了 20 位演员的录音。每位演员用六种情绪说同一句台词，每种情绪各说一次。120 条录音里，只有 20 条是中性，GPT-Audio-1.5 却有 <strong>97 次</strong>选了中性。</p>
+              <p>第二遍，我们给同一批录音附上描述声音特征的文字摘要。模型选中性的次数降到了 <strong>76 次</strong>，答对的次数从 33 次增加到 36 次。</p>
+              <p>逐条对照就能看出这 3 次是怎么来的。原先听错的录音里，有 9 条这次听对了。原先听对的录音里，又有 6 条被改错了。六种情绪里，模型看过摘要后一次也没选过“厌恶”。</p>
+              <p>声学摘要改变了模型选择答案的倾向。要判断它究竟听出了哪些差别，还得回到同一个人的同一句台词，看看换一种语气时，它能不能跟着改对。</p>
             </div>
           </article>
         </section>
@@ -144,7 +133,7 @@
               <p>02 / PRACTICE</p>
               <h2 id="practice-title">习作</h2>
             </div>
-            <p>记录实现练习、方法复现和进行中的实验。</p>
+            <p>收录数学笔记、方法复现和进行中的实验。</p>
           </header>
 
           <div class="practice-list">
@@ -165,6 +154,16 @@
                 <p>用随机特征方法复现二维 Poisson 算例。公开笔记本记录了一次运行，最大点态绝对误差约为 5.59 × 10<sup>−11</sup>。</p>
               </div>
               <a class="row-arrow" href="https://github.com/HuangBlac/RFM-PDE" target="_blank" rel="noreferrer" aria-label="打开 RFM-PDE 项目">↗</a>
+            </article>
+
+            <article class="practice-entry">
+              <span class="entry-number">P—03</span>
+              <div>
+                <p class="entry-meta">数学知识库 · 持续更新</p>
+                <h3><a href="https://huangblac.github.io/AI-Math-Docs/">统计学习、优化与数值方法笔记</a></h3>
+                <p>整理统计学习和优化方法的推导，记录求解偏微分方程时用到的数值方法，以及各自成立的条件。</p>
+              </div>
+              <a class="row-arrow" href="https://huangblac.github.io/AI-Math-Docs/" aria-label="阅读数学知识库">↗</a>
             </article>
           </div>
         </section>
