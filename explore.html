@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="小黑的晓店：黄晓黑关于语言模型训练、低精度算法、数学笔记与独立创作的个人内容站。">
+  <meta name="description" content="小黑的晓店：黄晓黑关于低精度推理、语言模型训练、数学笔记与独立创作的个人内容站。">
   <meta name="theme-color" content="#262a2f">
   <meta property="og:title" content="小黑的晓店｜黄晓黑的个人内容站">
-  <meta property="og:description" content="黄晓黑关于语言模型训练、低精度算法、数学笔记、公共写作与叙事创作的个人内容站。">
+  <meta property="og:description" content="黄晓黑关于低精度推理、语言模型训练、数学笔记、公共写作与叙事创作的个人内容站。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://huangblac.com/explore.html">
   <meta property="og:image" content="https://huangblac.com/assets/huangblac-avatar-512.png">
@@ -15,7 +15,7 @@
   <meta property="og:site_name" content="小黑的晓店">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="小黑的晓店｜黄晓黑的个人内容站">
-  <meta name="twitter:description" content="黄晓黑关于语言模型训练、低精度算法、数学笔记、公共写作与叙事创作的个人内容站。">
+  <meta name="twitter:description" content="黄晓黑关于低精度推理、语言模型训练、数学笔记、公共写作与叙事创作的个人内容站。">
   <meta name="twitter:image" content="https://huangblac.com/assets/huangblac-avatar-512.png">
   <title>小黑的晓店｜黄晓黑的个人内容站</title>
   <link rel="canonical" href="https://huangblac.com/explore.html">
@@ -37,7 +37,7 @@
           </span>
         </a>
 
-        <p class="masthead-note">大模型训练、低精度算法、数学笔记与创作</p>
+        <p class="masthead-note">低精度推理、大模型训练、数学笔记与创作</p>
 
         <nav class="site-navigation" aria-label="主导航">
           <a href="index.html">简历</a>
@@ -53,7 +53,7 @@
       </div>
       <div class="welcome-copy">
         <p class="overline">WELCOME / 欢迎光临</p>
-        <p><strong>这里是黄晓黑的个人内容站。</strong> 我在武汉大学读信息与计算科学，专注语言模型训练与低精度计算实验，也写数学笔记和短篇小说。</p>
+        <p><strong>这里是黄晓黑的个人内容站。</strong> 我在武汉大学读信息与计算科学，最近在研究权重量化如何影响大模型解数学题，也写数学笔记和短篇小说。</p>
       </div>
       <div class="welcome-guide">
         <strong>第一次来？</strong>
@@ -72,17 +72,17 @@
             </div>
             <div>
               <p class="story-meta"><span>小店精选</span><span>研究主线</span></p>
-              <h1>围绕语言模型训练与低精度计算做对照实验</h1>
+              <h1>模型生成得更快，每分钟就能答对更多题吗？</h1>
             </div>
           </header>
 
           <div class="lead-body">
-            <p>我从数学背景切入大模型研发，重点关注<strong>语言模型训练</strong>、<strong>低精度与量化算法</strong>以及<strong>推理系统实测</strong>。</p>
-            <p>每组实验先固定控制变量与待检验判断，分别记录单步吞吐、达到同一验证损失的耗时与真实任务表现，把测量结果和代码边界放在台面上供复查。</p>
+            <p>我把 Qwen3-4B 的权重量化到 3 位。在 A100 上，固定输出长度时，模型每秒能生成的词元多了约 <strong>32%</strong>。换成让模型自己决定何时结束解题，结果就复杂了。</p>
+            <p>同样的 256 道数学题，换两个采样种子各测一轮。量化后，两轮里模型都写得更长、答对的题更少。把生成速度也算进去，每分钟答对的题数一轮从 <strong>11.49 降到 10.26</strong>，另一轮从 <strong>11.17 升到 11.51</strong>。</p>
           </div>
 
           <div class="lead-actions">
-            <a class="primary-link" href="#work">查看代表实验 ↓</a>
+            <a class="primary-link" href="https://github.com/HuangBlac/low-precision-llm">查看实验报告与数据 ↗</a>
             <a href="https://github.com/HuangBlac" target="_blank" rel="noreferrer">访问 GitHub 主页 ↗</a>
           </div>
         </article>
@@ -97,6 +97,17 @@
           </header>
 
           <article class="content-entry content-entry-featured">
+            <div class="entry-label">数学推理</div>
+            <div class="entry-copy">
+              <p class="entry-meta">Qwen3-4B · 权重量化</p>
+              <h3><a href="https://github.com/HuangBlac/low-precision-llm">前面都算对了，下一步还会出错吗？</a></h3>
+              <p>如果两个模型从头各自解题，它们可能选了不同的解法。为了比较同一步，我在 508 道题上分别给原版和量化版相同的正确推导，再检查它们接下来的第一项数学推断。</p>
+              <p class="entry-detail">这一步被判错的比例，BF16 原版为 6.99%，3 位权重量化版为 14.57%。我接下来想弄清楚，模型出错后要多花多少步才能回到正确解法。</p>
+              <a class="entry-link" href="https://github.com/HuangBlac/low-precision-llm" target="_blank" rel="noreferrer">查看实验与代码 <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="content-entry">
             <div class="entry-label">训练对照</div>
             <div class="entry-copy">
               <p class="entry-meta">训练实验 · 低精度预训练</p>
@@ -230,10 +241,10 @@
             <img src="assets/huangblac-avatar-512.png" alt="丸君占据画面，藤都子害羞地藏在右侧的插画头像" width="512" height="512">
           </div>
           <h2 id="profile-title">黄晓黑 <small>Huang Blac</small></h2>
-          <p>武汉大学信息与计算科学本科生。关注大模型训练、低精度算法与推理系统。</p>
+          <p>武汉大学信息与计算科学本科生。关注低精度推理、大模型训练与推理系统。</p>
           <div class="profile-tags" aria-label="关注领域">
             <span>大模型训练</span>
-            <span>低精度算法</span>
+            <span>低精度推理</span>
             <span>PyTorch / vLLM</span>
             <span>统计学习</span>
             <span>少女乐队</span>
@@ -265,9 +276,9 @@
 
           <noscript>
             <ol class="focus-list">
-              <li><span>01</span><strong>语言模型训练</strong></li>
-              <li><span>02</span><strong>低精度与量化算法</strong></li>
-              <li><span>03</span><strong>推理框架与评测</strong></li>
+              <li><span>01</span><strong>低比特量化与数学推理</strong></li>
+              <li><span>02</span><strong>推理错误与纠正</strong></li>
+              <li><span>03</span><strong>语言模型训练</strong></li>
             </ol>
           </noscript>
         </section>

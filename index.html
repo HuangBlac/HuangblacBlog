@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="黄南樵（Huang Nanqiao）的个人简历。武汉大学信息与计算科学本科生，关注语言模型训练、低精度算法与模型评测。">
+  <meta name="description" content="黄南樵（Huang Nanqiao）的个人简历。武汉大学信息与计算科学本科生，研究低比特量化对数学推理的影响，也关注语言模型训练。">
   <meta name="theme-color" content="#f5f3ee">
   <meta property="og:title" content="黄南樵（Huang Nanqiao）｜个人简历">
-  <meta property="og:description" content="武汉大学信息与计算科学本科生。语言模型训练、低精度预训练对照与模型评测项目。">
+  <meta property="og:description" content="武汉大学信息与计算科学本科生。研究方向包括低比特量化、数学推理与语言模型训练。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://huangblac.com/">
   <meta property="og:image" content="https://huangblac.com/assets/huangblac-avatar-512.png">
@@ -15,7 +15,7 @@
   <meta property="og:site_name" content="Huang Nanqiao">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="黄南樵（Huang Nanqiao）｜个人简历">
-  <meta name="twitter:description" content="武汉大学信息与计算科学本科生。语言模型训练、低精度预训练对照与模型评测项目。">
+  <meta name="twitter:description" content="武汉大学信息与计算科学本科生。研究方向包括低比特量化、数学推理与语言模型训练。">
   <meta name="twitter:image" content="https://huangblac.com/assets/huangblac-avatar-512.png">
   <title>黄南樵（Huang Nanqiao）｜个人简历</title>
   <link rel="canonical" href="https://huangblac.com/">
@@ -37,7 +37,7 @@
       <section class="resume-intro" aria-labelledby="resume-name">
         <h1 id="resume-name">黄南樵 <span lang="en">Huang Nanqiao</span></h1>
         <p class="resume-affiliation">武汉大学数学与统计学院 · 信息与计算科学（自强班）本科</p>
-        <p class="resume-summary">我关注语言模型怎样从训练中学到能力。做过掩码语言模型的训练对照与生成诊断，目前也在探索低精度训练对效率和模型学习的影响。</p>
+        <p class="resume-summary">我关注大语言模型的低精度推理与训练。最近在研究两个问题：权重量化让模型生成得更快，能否让它在相同时间内答对更多数学题？给定相同的正确推导，量化会怎样影响下一步的判断？</p>
         <ul class="resume-contact" aria-label="联系与代表作">
           <li><a href="mailto:huangblac@gmail.com">huangblac@gmail.com</a></li>
           <li><a href="https://github.com/HuangBlac">GitHub <span aria-hidden="true">↗</span></a></li>
@@ -48,6 +48,16 @@
       <div class="resume-body">
         <section class="resume-section resume-research" aria-labelledby="research-title">
           <h2 id="research-title">研究与项目</h2>
+          <article class="resume-project">
+            <h3><a href="https://github.com/HuangBlac/low-precision-llm">低比特量化对数学推理的影响 <span aria-hidden="true">↗</span></a></h3>
+            <p class="resume-meta">个人研究 · 2026 至今</p>
+            <ul>
+              <li>在 NVIDIA A100 上，对比 Qwen3-4B 的 BF16 原版与 GPTQ 量化版（3 位权重、16 位激活）。固定生成长度时，量化版的吞吐量提高约 <strong>32%</strong>。</li>
+              <li>用两个采样种子分别测试同一批 256 道 MATH-500 开发题。量化后，每分钟答对的题数一轮从 11.49 降至 10.26，另一轮从 11.17 升至 11.51。</li>
+              <li>另取 508 道题，让两个版本从相同的正确推导继续解题。量化后，下一步数学推断被判错的比例从 <strong>6.99%</strong> 升至 <strong>14.57%</strong>。</li>
+            </ul>
+          </article>
+
           <article class="resume-project">
             <h3><a href="https://github.com/HuangBlac/DiffusionLLM">掩码语言模型训练与生成诊断 <span aria-hidden="true">↗</span></a></h3>
             <p class="resume-meta">个人研究 · 2026</p>
@@ -90,6 +100,8 @@
             <p class="resume-meta">2023.09 入学 · 预计 2027.06 毕业</p>
             <h3>湖北应用数学中心</h3>
             <p>2027 级直博待录取</p>
+            <h3>深圳河套学院</h3>
+            <p>2027 级联合培养博士预录取（已确认）</p>
           </section>
 
           <section class="resume-section" aria-labelledby="awards-title">
