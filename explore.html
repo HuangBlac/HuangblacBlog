@@ -49,7 +49,7 @@
     <section class="welcome-strip" aria-label="网站简介">
       <div class="welcome-mark" aria-hidden="true">
         <span>LLM</span>
-        <span>FP8</span>
+        <span>W3</span>
       </div>
       <div class="welcome-copy">
         <p class="overline">WELCOME / 欢迎光临</p>
@@ -57,7 +57,7 @@
       </div>
       <div class="welcome-guide">
         <strong>第一次来？</strong>
-        <p>先看“工作”查验已完成的训练对照与评测；再看“习作”了解当前正在推进的实现与测速。</p>
+        <p>从 Qwen3-4B 的数学解题实验开始，看看量化如何影响生成速度和推理准确率。</p>
         <a href="#work">从代表工作开始 →</a>
       </div>
     </section>
@@ -82,7 +82,7 @@
           </div>
 
           <div class="lead-actions">
-            <a class="primary-link" href="https://github.com/HuangBlac/low-precision-llm">查看实验报告与数据 ↗</a>
+            <a class="primary-link" href="https://github.com/HuangBlac/low-precision-llm">low-precision-llm 项目仓库 ↗</a>
             <a href="https://github.com/HuangBlac" target="_blank" rel="noreferrer">访问 GitHub 主页 ↗</a>
           </div>
         </article>
@@ -103,17 +103,7 @@
               <h3><a href="https://github.com/HuangBlac/low-precision-llm">前面都算对了，下一步还会出错吗？</a></h3>
               <p>如果两个模型从头各自解题，它们可能选了不同的解法。为了比较同一步，我在 508 道题上分别给原版和量化版相同的正确推导，再检查它们接下来的第一项数学推断。</p>
               <p class="entry-detail">这一步被判错的比例，BF16 原版为 6.99%，3 位权重量化版为 14.57%。我接下来想弄清楚，模型出错后要多花多少步才能回到正确解法。</p>
-              <a class="entry-link" href="https://github.com/HuangBlac/low-precision-llm" target="_blank" rel="noreferrer">查看实验与代码 <span>↗</span></a>
-            </div>
-          </article>
-
-          <article class="content-entry">
-            <div class="entry-label">训练对照</div>
-            <div class="entry-copy">
-              <p class="entry-meta">训练实验 · 低精度预训练</p>
-              <h3>低精度预训练的 BF16 与 FP8 对照</h3>
-              <p>在单张 NVIDIA L4 上固定初始权重、样本顺序和学习率调度，在字符级 GPT 的 24 个线性投影中使用 FP8（保留 FP32 主权重与优化器状态），两组各运行 2,000 步并统一用 BF16 计算验证损失。</p>
-              <p class="entry-detail">完成 2,000 步耗时由 382.25 秒（BF16）降至 370.42 秒（FP8），首次达到 1.55 验证损失门槛则分别耗时 133.38 秒与 143.43 秒，区分单步吞吐收益与同质量训练成本。</p>
+              <a class="entry-link" href="https://github.com/HuangBlac/low-precision-llm/blob/main/docs/总实验报告.md" target="_blank" rel="noreferrer">阅读总实验报告 <span>↗</span></a>
             </div>
           </article>
 

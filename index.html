@@ -41,7 +41,7 @@
         <ul class="resume-contact" aria-label="联系与代表作">
           <li><a href="mailto:huangblac@gmail.com">huangblac@gmail.com</a></li>
           <li><a href="https://github.com/HuangBlac">GitHub <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/HuangBlac/DiffusionLLM">DiffusionLLM <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/HuangBlac/low-precision-llm">low-precision-llm <span aria-hidden="true">↗</span></a></li>
         </ul>
       </section>
 
@@ -66,17 +66,6 @@
               <li>提出问题、设计对照并分析训练和生成结果。</li>
               <li>在 Qwen2.5-0.5B Base 上比较自回归与掩码去噪训练，两组各运行 512 步。固定权重后，检验遮盖比例和已填词元如何影响后续预测。</li>
               <li>在 100 条开发样本上，半遮盖与全遮盖的词元恢复准确率分别为 <strong>34.53%</strong> 和 <strong>4.08%</strong>。</li>
-            </ul>
-          </article>
-
-          <article class="resume-project">
-            <h3>低精度预训练的 BF16 与 FP8 对照</h3>
-            <p class="resume-meta">训练实验 · 2026</p>
-            <ul>
-              <li>在字符级 GPT 上比较 BF16 与 FP8 训练，分别测量固定步数和达到同一验证损失的耗时。</li>
-              <li>在单张 NVIDIA L4 上固定初始权重、样本顺序和学习率调度，两组各运行 2,000 步。</li>
-              <li>在 24 个线性投影中使用 FP8，保留 FP32 主权重和优化器状态，两组统一用 BF16 计算验证损失。</li>
-              <li>完成 2,000 步并读出验证损失，BF16 与 FP8 分别耗时 <strong>382.25 秒</strong>和 <strong>370.42 秒</strong>。首次达到 1.55 验证损失门槛的耗时分别为 133.38 秒和 143.43 秒。</li>
             </ul>
           </article>
 

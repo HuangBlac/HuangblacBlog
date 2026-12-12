@@ -65,12 +65,9 @@ $publicFiles = @(
   "caidan.html",
   "caidan.js",
   "after-hours.html",
-  "gaosongdeng-cup.html",
-  "gaosongdeng-cup.css",
   "assets/huangblac-avatar-512.png",
   "assets/favicon-32.png",
-  "assets/apple-touch-icon.png",
-  "assets/bf16-fp8-char-gpt-l4.png"
+  "assets/apple-touch-icon.png"
 )
 
 foreach ($fileName in $publicFiles) {
@@ -106,7 +103,6 @@ $catalog = (Get-Content -Raw -Encoding UTF8 (Join-Path $projectRoot "content/art
 $sitemapUrls = New-Object System.Collections.Generic.List[string]
 $sitemapUrls.Add("$siteUrl/")
 $sitemapUrls.Add("$siteUrl/explore.html")
-$sitemapUrls.Add("$siteUrl/gaosongdeng-cup.html")
 
 foreach ($article in $catalog.articles) {
   $articleUrl = "$siteUrl/article/$($article.slug)/"
